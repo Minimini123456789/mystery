@@ -1,0 +1,642 @@
+{
+  "v": 1,
+  "id": "cf-mx3hj4pqkvit",
+  "name": "Kvitvik",
+  "worldId": "w-mx3hj4pqkvit",
+  "world": {
+    "setting": "a small fishing town at the end of a Norwegian fjord, present day, January",
+    "tone": "quiet, cold, polite on the surface; everyone knows everyone's business",
+    "why": "an avalanche closed the only road, and the storm has stopped the ferry",
+    "common": "Halvard Nygaard runs the grocery in the market hall and lends money to half the town; the church roof fund is short; the fish stall had a bad winter",
+    "day": "a Thursday. 05:00 Jonas and Tor plough the roads and the schoolyard; 07:00 Ingrid and Lars open the fish stall; 08:00 Halvard opens the grocery, Kari at the counter from 09:00; 08:30 school starts, Sigrid teaching; about 10:00 the sun barely clears the mountains and is gone again by 13:00; 15:00 the fish stall closes; 16:00 Sjøbua opens; 18:00 the grocery closes, Kari helps Halvard lock the front, and Halvard stays on alone doing the accounts in the back room; 19:00 to about 21:30 the knitting circle at Marit's; 20:00 the storm comes in off the fjord and the snow starts; the ferry and the road stay closed; about 01:00 the snow stops and Sjøbua closes",
+    "weather": "polar night: about three hours of grey daylight around noon, dark by 15:00; minus 12 and falling; a hard wind off the fjord from 20:00 and heavy snow from 20:00 until about 01:00, then still and starry, minus 18 by morning; the square and the quay lit by a few orange street lamps; fresh snow over everything by morning, so tracks made after 01:00 show clearly"
+  },
+  "people": {
+    "n2": {
+      "marks": [],
+      "weak": "keeps a debt book with half the town in it, and is not above using it",
+      "tells": "",
+      "schedule": "08:00-18:00 the grocery; 18:00 locks the front door with Kari; from 18:00 the accounts in the back room, alone",
+      "sleeps": "the study in the Nygaard house, alone, since the autumn"
+    },
+    "n3": {
+      "marks": [
+        "left-handed",
+        "has a key to the market hall",
+        "knits with red wool",
+        "has sleeping pills"
+      ],
+      "weak": "has been seeing Bjørn Aasen behind Halvard's back",
+      "tells": "knits faster and drops stitches",
+      "schedule": "08:30-15:00 teaching at the school; 15:00-18:00 marking at home; 19:00-21:30 the knitting circle at Marit's; 21:30 walks home",
+      "sleeps": "her own room in the Nygaard house, alone; Halvard sleeps in the study"
+    },
+    "n4": {
+      "marks": [
+        "uses snus",
+        "drives a snowmobile",
+        "owes Halvard money",
+        "out after midnight"
+      ],
+      "weak": "the bar is going under, and he is seeing Sigrid Nygaard",
+      "tells": "wipes the counter that is already clean",
+      "schedule": "the day at home and on errands; 16:00-01:00 behind the bar at Sjøbua; 01:00 closes the bar",
+      "sleeps": "Aasen house above the bar, alone; Olav rents the spare room across the landing"
+    },
+    "n5": {
+      "marks": [
+        "left-handed",
+        "small feet",
+        "owes Halvard money",
+        "has a church key"
+      ],
+      "weak": "borrowed from Halvard to hide a hole in the church roof fund that he caused himself",
+      "tells": "quotes scripture and looks at his hands",
+      "schedule": "08:00-12:00 at the church; 14:00-17:00 home visits; 18:00 supper at the parsonage; from 19:00 writing his sermon",
+      "sleeps": "the parsonage, alone"
+    },
+    "n6": {
+      "marks": [
+        "uses snus",
+        "has a key to the market hall",
+        "small feet",
+        "out after midnight"
+      ],
+      "weak": "sells fish bought off the books from a foreign trawler",
+      "tells": "swears and changes the subject to the weather",
+      "schedule": "07:00-15:00 the fish stall; 15:00-19:00 at home; 19:00-22:00 at Sjøbua; 22:00 home",
+      "sleeps": "Haugen house, alone"
+    },
+    "n7": {
+      "marks": [
+        "uses snus",
+        "has a key to the market hall",
+        "drives a snowmobile",
+        "out after midnight"
+      ],
+      "weak": "drove drunk last winter and hit Halvard's car; Halvard knows and has kept quiet, for a price",
+      "tells": "goes silent and rubs the back of his neck",
+      "schedule": "05:00-08:00 ploughing with Jonas; 08:00-17:00 in his workshop; 18:00-21:00 at Sjøbua; 21:00 home to the workshop",
+      "sleeps": "the flat above his workshop, alone"
+    },
+    "n8": {
+      "marks": [
+        "left-handed",
+        "knits with red wool",
+        "has sleeping pills",
+        "has a church key"
+      ],
+      "weak": "still takes medicines from her old nursing bag and gives them to neighbours who ask",
+      "tells": "becomes extra cheerful and offers coffee",
+      "schedule": "the day at home; 19:00-21:30 hosts the knitting circle; 21:30 washes up, then to bed",
+      "sleeps": "Vik house, alone"
+    },
+    "n26": {
+      "marks": [],
+      "weak": "",
+      "tells": ""
+    },
+    "n27": {
+      "marks": [],
+      "weak": "",
+      "tells": "",
+      "sees": {
+        "text": "from her kitchen window on the church path, Kvitvik church and the parsonage, 21:45-00:30",
+        "places": [
+          "n11",
+          "n16"
+        ],
+        "from": "21:45",
+        "to": "00:30"
+      }
+    },
+    "n23": {
+      "marks": [],
+      "weak": "",
+      "tells": ""
+    },
+    "n40": {
+      "marks": [],
+      "weak": "",
+      "tells": ""
+    },
+    "n41": {
+      "marks": [],
+      "weak": "",
+      "tells": "",
+      "sees": {
+        "text": "from his room above Sjøbua, Sjøbua and the quay, 01:00-03:00",
+        "places": [
+          "n15",
+          "n45"
+        ],
+        "from": "01:00",
+        "to": "03:00"
+      }
+    },
+    "n42": {
+      "marks": [],
+      "weak": "",
+      "tells": "",
+      "sees": {
+        "text": "from her window over the square, the market hall, Kvitvik school and the Nygaard house, 21:00-04:00",
+        "places": [
+          "n9",
+          "n17",
+          "n18"
+        ],
+        "from": "21:00",
+        "to": "04:00"
+      }
+    },
+    "n43": {
+      "marks": [],
+      "weak": "",
+      "tells": ""
+    },
+    "n44": {
+      "marks": [],
+      "weak": "",
+      "tells": ""
+    },
+    "n46": {
+      "marks": [],
+      "weak": "",
+      "tells": ""
+    }
+  },
+  "places": {
+    "n9": {
+      "spots": [
+        "Halvard's study desk",
+        "the kitchen bin",
+        "the bathroom cabinet",
+        "the hallway coat rack"
+      ]
+    },
+    "n10": {
+      "spots": [
+        "the shed",
+        "the kitchen table",
+        "the coat pockets by the door"
+      ]
+    },
+    "n11": {
+      "spots": [
+        "Eirik's writing desk",
+        "the hall cupboard",
+        "the boot rack"
+      ]
+    },
+    "n12": {
+      "spots": [
+        "the porch",
+        "the freezer",
+        "the kitchen drawer"
+      ]
+    },
+    "n13": {
+      "spots": [
+        "the workshop bench",
+        "the snowmobile trailer",
+        "the key board by the door"
+      ]
+    },
+    "n14": {
+      "spots": [
+        "the yarn baskets",
+        "the old nursing bag",
+        "the sideboard"
+      ]
+    },
+    "n15": {
+      "spots": [
+        "behind the bar",
+        "the back door step",
+        "the coat hooks",
+        "the toilet window sill",
+        "the wood stove"
+      ]
+    },
+    "n16": {
+      "spots": [
+        "the side door",
+        "the sacristy",
+        "the organ loft",
+        "the path through the graveyard"
+      ]
+    },
+    "n17": {
+      "spots": [
+        "Sigrid's classroom desk",
+        "the staff room",
+        "the schoolyard"
+      ]
+    },
+    "n18": {
+      "spots": [
+        "Halvard's counter",
+        "the back storeroom",
+        "the back door",
+        "the snow behind the hall",
+        "the fish stall",
+        "the boiler room",
+        "the front door"
+      ]
+    },
+    "n45": {
+      "spots": [
+        "the bollards",
+        "the edge of the quay",
+        "the boat ramp",
+        "the fish crates"
+      ]
+    }
+  },
+  "clues": [
+    {
+      "id": "k1",
+      "name": "Smudged note",
+      "type": "document",
+      "foundAt": [
+        "n18",
+        "n9"
+      ],
+      "text": "a short unsigned note, \"We need to talk tonight\", the ink smeared along its left side",
+      "points": [
+        "left-handed"
+      ],
+      "when": "",
+      "picture": "a scrap of lined paper folded twice, one hurried line of handwriting, the ink smudged into a grey blur along the left side where a hand dragged through it"
+    },
+    {
+      "id": "k2",
+      "name": "Snus pouch",
+      "type": "trace",
+      "foundAt": [
+        "n18",
+        "n16"
+      ],
+      "text": "a used snus pouch, still damp, pressed into the snow",
+      "points": [
+        "uses snus"
+      ],
+      "when": "",
+      "picture": "a used snus pouch, tiny and soggy, brown-stained, half sunk in trodden snow by a doorstep"
+    },
+    {
+      "id": "k3",
+      "name": "Unforced back door",
+      "type": "trace",
+      "foundAt": [
+        "n18"
+      ],
+      "text": "the market hall's back door is locked again from outside; the lock and the frame are clean, with no scratch or splinter",
+      "points": [
+        "has a key to the market hall"
+      ],
+      "when": "",
+      "picture": "an old iron lock on a weathered back door, its keyhole and plate unmarked, a clean ridge in the snow on the sill where the door was opened and shut"
+    },
+    {
+      "id": "k4",
+      "name": "Snowmobile tracks",
+      "type": "trace",
+      "foundAt": [
+        "n18",
+        "n17"
+      ],
+      "text": "fresh snowmobile tracks crossing the snow from the fjord path, made after the last snowfall",
+      "points": [
+        "drives a snowmobile"
+      ],
+      "when": "made after the snow stopped, so after about 01:00",
+      "picture": "a snowmobile track across fresh snow, the ridged pattern crisp at the edges, crossing older ploughed ruts under the orange light of a street lamp"
+    },
+    {
+      "id": "k5",
+      "name": "Small boot print",
+      "type": "trace",
+      "foundAt": [
+        "n18",
+        "n16"
+      ],
+      "text": "a small boot print, about size 37, frozen into the slush",
+      "points": [
+        "small feet"
+      ],
+      "when": "",
+      "picture": "a small boot print frozen into grey slush, the heel deep and the tread blurred, among older, larger prints"
+    },
+    {
+      "id": "k6",
+      "name": "Red wool",
+      "type": "object",
+      "foundAt": [
+        "n18",
+        "n15"
+      ],
+      "text": "a tuft of red knitting wool caught on a nail by a door",
+      "points": [
+        "knits with red wool"
+      ],
+      "when": "",
+      "picture": "a few red wool fibres snagged on a rusty nail in a door frame, pulled loose from a knitted garment, frost on the wood"
+    },
+    {
+      "id": "k7",
+      "name": "Empty blister pack",
+      "type": "object",
+      "foundAt": [
+        "n9",
+        "n15"
+      ],
+      "text": "an empty blister pack of prescription sleeping pills, label torn off",
+      "points": [
+        "has sleeping pills"
+      ],
+      "when": "",
+      "picture": "an empty foil blister pack, crumpled and bent, every bubble pushed through, a ragged edge where a label was torn off"
+    },
+    {
+      "id": "k8",
+      "name": "Torn debt book",
+      "type": "document",
+      "foundAt": [
+        "n9",
+        "n18"
+      ],
+      "text": "Halvard's debt book; one page has been cut out with a knife",
+      "points": [
+        "owes Halvard money"
+      ],
+      "when": "",
+      "picture": "a small worn notebook lying open, columns of names and figures in pencil, a page cut out close to the spine leaving a thin ragged stub"
+    },
+    {
+      "id": "k9",
+      "name": "Figure on the square",
+      "type": "overheard",
+      "foundAt": [
+        "n15"
+      ],
+      "text": "a regular saw someone cross the square well after midnight, too far away to see who",
+      "points": [
+        "out after midnight"
+      ],
+      "when": ""
+    },
+    {
+      "id": "k10",
+      "name": "Unlocked side door",
+      "type": "overheard",
+      "foundAt": [
+        "n16"
+      ],
+      "text": "the church's side door, always locked at night, was found open the next morning",
+      "points": [
+        "has a church key"
+      ],
+      "when": ""
+    }
+  ],
+  "gossip": [
+    {
+      "id": "g1",
+      "name": "Sjøbua shut early",
+      "about": "Bjørn Aasen",
+      "says": "Sjøbua was dark before ten that night - Olav went down for his last dram and found the door locked.",
+      "from": [
+        "n41",
+        "n43",
+        "n15"
+      ],
+      "truth": "random"
+    },
+    {
+      "id": "g2",
+      "name": "A snowmobile after midnight",
+      "about": "Kvitvik",
+      "says": "Somebody's snowmobile went through town twice after midnight, once toward the market hall and once back.",
+      "from": [
+        "n42",
+        "n44",
+        "n45"
+      ],
+      "truth": "random",
+      "points": [
+        "drives a snowmobile"
+      ]
+    },
+    {
+      "id": "g3",
+      "name": "Separate rooms",
+      "about": "Sigrid Nygaard",
+      "says": "Halvard and Sigrid had been sleeping in separate rooms since the autumn.",
+      "from": [
+        "n23",
+        "n18"
+      ],
+      "truth": "true"
+    },
+    {
+      "id": "g4",
+      "name": "Halvard's little book",
+      "about": "Halvard Nygaard",
+      "says": "Halvard lent money to half the town and wrote every krone down in a little book.",
+      "from": [
+        "n40",
+        "n18"
+      ],
+      "truth": "true",
+      "start": true
+    },
+    {
+      "id": "g5",
+      "name": "The roof fund",
+      "about": "Eirik Lunde",
+      "says": "The church roof fund is short, and the pastor has been counting the collection twice.",
+      "from": [
+        "n27",
+        "n16"
+      ],
+      "truth": "random",
+      "start": true
+    },
+    {
+      "id": "g6",
+      "name": "Marit's nursing bag",
+      "about": "Marit Vik",
+      "says": "Marit hands out pills from her old nursing bag to anyone who asks.",
+      "from": [
+        "n27",
+        "n23",
+        "n14"
+      ],
+      "truth": "random"
+    },
+    {
+      "id": "g7",
+      "name": "Ingrid on the quay",
+      "about": "Ingrid Haugen",
+      "says": "Ingrid walks the quay at night when she can't sleep - she was out there again that night, after eleven.",
+      "from": [
+        "n26",
+        "n43",
+        "n45"
+      ],
+      "truth": "random"
+    },
+    {
+      "id": "g8",
+      "name": "Tor's workshop light",
+      "about": "Tor Solberg",
+      "says": "Tor's workshop light was on half the night; he never sleeps when there's an engine to fix.",
+      "from": [
+        "n44",
+        "n17"
+      ],
+      "truth": "random"
+    },
+    {
+      "id": "g9",
+      "name": "Late light at the hall",
+      "about": "The market hall",
+      "says": "The market hall light was still on near midnight, and the back door was opened and locked again with a key; nobody broke in.",
+      "from": [
+        "n42",
+        "n15"
+      ],
+      "truth": "random",
+      "points": [
+        "has a key to the market hall"
+      ]
+    },
+    {
+      "id": "g10",
+      "name": "Light steps on the square",
+      "about": "The market hall",
+      "says": "After the snow stopped somebody crossed the square in a hurry, light quick steps, small boots by the sound of them.",
+      "from": [
+        "n42",
+        "n17"
+      ],
+      "truth": "random",
+      "points": [
+        "small feet"
+      ]
+    },
+    {
+      "id": "g11",
+      "name": "The church door in the night",
+      "about": "Kvitvik church",
+      "says": "The church side door was banging in the wind after midnight, as if someone had unlocked it and not shut it properly.",
+      "from": [
+        "n27",
+        "n16"
+      ],
+      "truth": "random",
+      "points": [
+        "has a church key"
+      ]
+    }
+  ],
+  "weapons": [
+    {
+      "id": "w1",
+      "name": "Sleeping pills",
+      "method": "sleeping pills crushed into the coffee in his thermos, and then left to freeze in the snow behind the market hall",
+      "kept": {
+        "place": "n14",
+        "spot": "the old nursing bag"
+      },
+      "access": "anyone who visits Marit, the knitting circle on Thursdays among them, or anyone Marit gives pills to when they ask; Sigrid has her own on prescription in the bathroom cabinet at home",
+      "missing": "the old nursing bag stands unbuckled; one bundle of pill strips has its elastic band lying loose beside it, and a strip of sleeping pills is gone from it",
+      "ends": {
+        "place": "n18",
+        "spot": "Halvard's counter"
+      },
+      "text": "Halvard's steel coffee thermos with its cup screwed back on, a gritty white sediment in the last of the cold coffee",
+      "picture": "a dented steel coffee thermos on a cluttered shop counter, its cup unscrewed beside it, cold coffee in the cup with a gritty pale sediment settled at the bottom"
+    },
+    {
+      "id": "w2",
+      "name": "A heavy spanner",
+      "method": "a blow to the back of the head with a heavy adjustable spanner, at the back door of the market hall",
+      "kept": {
+        "place": "n13",
+        "spot": "the workshop bench"
+      },
+      "access": "Tor, and anyone who walks into the workshop, which is never locked; Bjørn and Jonas use the tools often",
+      "missing": "on the pegboard above the workshop bench, the painted outline of the big adjustable spanner is empty; every other tool hangs in its place",
+      "ends": {
+        "place": "n18",
+        "spot": "the snow behind the hall"
+      },
+      "text": "a heavy adjustable spanner half buried in the snow behind the bins, frost on the jaws and a dark smear on the handle",
+      "picture": "an old adjustable spanner half sunk in snow behind some bins, only the handle showing, oily and scuffed, frost on the metal and a darker smear near the jaws"
+    },
+    {
+      "id": "w3",
+      "name": "A boat hook",
+      "method": "pushed off the quay into the black fjord, and held off with a boat hook when he grabbed for the ladder",
+      "kept": {
+        "place": "n12",
+        "spot": "the porch"
+      },
+      "access": "anyone passing on the quay; Ingrid's porch is open, and the boat hook leans in the corner among the nets",
+      "missing": "the boat hook that always leans in the corner of the porch among the nets is gone; a clean line in the frost shows where it stood",
+      "ends": {
+        "place": "n45",
+        "spot": "the boat ramp"
+      },
+      "text": "a long wooden boat hook lying in the frozen slush at the foot of the boat ramp, its iron hook bent",
+      "picture": "a wooden boat hook lying across an icy stone ramp, half frozen into grey slush, the iron hook bent out of true, seaweed on the shaft"
+    },
+    {
+      "id": "w4",
+      "name": "A brass candlestick",
+      "method": "a blow from a heavy brass candlestick in the back storeroom of the market hall",
+      "kept": {
+        "place": "n16",
+        "spot": "the sacristy"
+      },
+      "access": "Eirik, Marit and Agnes, anyone with a church key, or anyone who finds the side door open",
+      "missing": "of the pair of heavy brass candlesticks on the sacristy shelf only one is left; a clean ring in the dust shows where its twin stood",
+      "ends": {
+        "place": "n18",
+        "spot": "the back storeroom"
+      },
+      "text": "a heavy brass candlestick pushed behind the flour sacks, its base dented and dark",
+      "picture": "an old brass candlestick tipped behind flour sacks, tarnished, a dent in its square base and a darker mark, a drift of spilled flour over it"
+    },
+    {
+      "id": "w5",
+      "name": "An iron poker",
+      "method": "a blow with an iron fire poker on the dark quay on his way past Sjøbua",
+      "kept": {
+        "place": "n15",
+        "spot": "the wood stove"
+      },
+      "access": "anyone in the bar; Bjørn and the regulars use it all evening",
+      "missing": "the iron poker is gone from its hook by the wood stove; the shovel and tongs still hang beside the empty hook",
+      "ends": {
+        "place": "n45",
+        "spot": "the fish crates"
+      },
+      "text": "an iron fire poker pushed between the frozen fish crates, its end bent, dark frost along it",
+      "picture": "a fire poker pushed in between stacked fish crates under snow, its end bent, soot and frost along the iron"
+    }
+  ],
+  "rules": {
+    "victim": "n2",
+    "neverKiller": [],
+    "alwaysSuspect": [],
+    "weapons": [],
+    "difficulty": "medium",
+    "accusations": null,
+    "detective": "Cormac Thursby",
+    "doctor": "n46"
+  },
+  "at": 1796056271774
+}

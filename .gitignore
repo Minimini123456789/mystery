@@ -1,0 +1,23 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+test/fixtures/recall-vec/
+
+# Play data and personal settings: never commit these
+data/chats/
+data/cases/state/
+data/cases/img/
+data/world/state/
+data/world/snaps/
+data/dashboard/state/
+data/databank-trace/
+data/fired-log/
+data/litopys/chats/
+data/litopys/prompt-cut/
+data/lorebooks/world-*.json
+data/registry/
+data/.cache/
+data/settings.json
+data/library.json
+data/tools/image.json

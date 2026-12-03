@@ -1,0 +1,352 @@
+{
+  "events": [
+    {
+      "id": "kept_promise",
+      "off": true
+    },
+    {
+      "id": "broke_promise",
+      "off": true
+    },
+    {
+      "id": "told_truth",
+      "off": true
+    },
+    {
+      "id": "caught_lying",
+      "off": true
+    },
+    {
+      "id": "shared_secret",
+      "off": true
+    },
+    {
+      "id": "kept_her_secret",
+      "off": true
+    },
+    {
+      "id": "betrayed_secret",
+      "off": true
+    },
+    {
+      "id": "manipulated_her",
+      "off": true
+    },
+    {
+      "id": "abandoned_her",
+      "off": true
+    },
+    {
+      "id": "respected_limit",
+      "off": true
+    },
+    {
+      "id": "pushed_limit",
+      "off": true
+    },
+    {
+      "id": "introduced_self",
+      "off": true
+    },
+    {
+      "id": "shared_vulnerability",
+      "off": true
+    },
+    {
+      "id": "owned_mistake",
+      "off": true
+    },
+    {
+      "id": "compliment",
+      "off": true
+    },
+    {
+      "id": "shared_laughter",
+      "off": true
+    },
+    {
+      "id": "remembered_detail",
+      "off": true
+    },
+    {
+      "id": "gift",
+      "off": true
+    },
+    {
+      "id": "cold_shoulder",
+      "off": true
+    },
+    {
+      "id": "teased_her",
+      "off": true
+    },
+    {
+      "id": "confessed_feelings",
+      "off": true
+    },
+    {
+      "id": "shared_meal",
+      "off": true
+    },
+    {
+      "id": "shared_victory",
+      "off": true
+    },
+    {
+      "id": "checked_on_her",
+      "off": true
+    },
+    {
+      "id": "thanked_her",
+      "off": true
+    },
+    {
+      "id": "invited_her",
+      "off": true
+    },
+    {
+      "id": "shared_interest",
+      "off": true
+    },
+    {
+      "id": "long_talk",
+      "off": true
+    },
+    {
+      "id": "surprise_gesture",
+      "off": true
+    },
+    {
+      "id": "inside_joke",
+      "off": true
+    },
+    {
+      "id": "pet_name",
+      "off": true
+    },
+    {
+      "id": "shared_routine",
+      "off": true
+    },
+    {
+      "id": "promised_future",
+      "off": true
+    },
+    {
+      "id": "gave_order",
+      "off": true
+    },
+    {
+      "id": "asked_her_advice",
+      "off": true
+    },
+    {
+      "id": "deferred_to_her",
+      "off": true
+    },
+    {
+      "id": "overruled_her",
+      "off": true
+    },
+    {
+      "id": "protected_her_standing",
+      "off": true
+    },
+    {
+      "id": "humiliated_her",
+      "off": true
+    },
+    {
+      "id": "impressed_her",
+      "off": true
+    },
+    {
+      "id": "taught_her",
+      "off": true
+    },
+    {
+      "id": "acted_cowardly",
+      "off": true
+    },
+    {
+      "id": "stood_ground",
+      "off": true
+    },
+    {
+      "id": "trusted_task",
+      "off": true
+    },
+    {
+      "id": "took_blame",
+      "off": true
+    },
+    {
+      "id": "boasted",
+      "off": true
+    },
+    {
+      "id": "gentle_touch",
+      "off": true
+    },
+    {
+      "id": "unwanted_touch",
+      "off": true
+    },
+    {
+      "id": "flirt",
+      "off": true
+    },
+    {
+      "id": "kiss",
+      "off": true
+    },
+    {
+      "id": "tender_kiss",
+      "off": true
+    },
+    {
+      "id": "hug",
+      "off": true
+    },
+    {
+      "id": "intimacy",
+      "off": true
+    },
+    {
+      "id": "rejected_advance",
+      "off": true
+    },
+    {
+      "id": "held_hands",
+      "off": true
+    },
+    {
+      "id": "lingering_look",
+      "off": true
+    },
+    {
+      "id": "danced_together",
+      "off": true
+    },
+    {
+      "id": "cuddled",
+      "off": true
+    },
+    {
+      "id": "gave_massage",
+      "off": true
+    },
+    {
+      "id": "slept_beside",
+      "off": true
+    },
+    {
+      "id": "raised_voice",
+      "off": true
+    },
+    {
+      "id": "insult",
+      "off": true
+    },
+    {
+      "id": "threat",
+      "off": true
+    },
+    {
+      "id": "fair_argument",
+      "off": true
+    },
+    {
+      "id": "apology",
+      "off": true
+    },
+    {
+      "id": "attacked_her",
+      "off": true
+    },
+    {
+      "id": "jealous_scene",
+      "off": true
+    },
+    {
+      "id": "forgave_her",
+      "off": true
+    },
+    {
+      "id": "ultimatum",
+      "off": true
+    },
+    {
+      "id": "hinted_leverage",
+      "off": true
+    },
+    {
+      "id": "silent_treatment",
+      "off": true
+    },
+    {
+      "id": "made_up",
+      "off": true
+    },
+    {
+      "id": "unfaithful",
+      "off": true
+    },
+    {
+      "id": "broke_up",
+      "off": true
+    },
+    {
+      "id": "protected_her",
+      "off": true
+    },
+    {
+      "id": "cared_for_kin",
+      "off": true
+    },
+    {
+      "id": "tended_her",
+      "off": true
+    },
+    {
+      "id": "ignored_her_need",
+      "off": true
+    },
+    {
+      "id": "comforted_her",
+      "off": true
+    },
+    {
+      "id": "kept_company",
+      "off": true
+    },
+    {
+      "id": "nursed_her",
+      "off": true
+    },
+    {
+      "id": "shared_grief",
+      "off": true
+    },
+    {
+      "id": "sacrificed_for_her",
+      "off": true
+    },
+    {
+      "id": "met_family",
+      "off": true
+    },
+    {
+      "id": "moved_in",
+      "off": true
+    },
+    {
+      "id": "novelty",
+      "off": true
+    },
+    {
+      "id": "danger",
+      "off": true
+    }
+  ]
+}

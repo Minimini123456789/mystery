@@ -1,0 +1,34 @@
+{
+  "families": {
+    "trust": false,
+    "warmth": false,
+    "power": false,
+    "body": false,
+    "conflict": false,
+    "care": false,
+    "knowledge": false
+  },
+  "injection": {
+    "enabled": false
+  },
+  "said": {
+    "inject": false
+  },
+  "journal": {
+    "on": false,
+    "inject": false
+  },
+  "layout": {
+    "inject": false
+  },
+  "bond": {
+    "inject": false
+  },
+  "leakCheck": false,
+  "autoSoul": false,
+  "sensorModel": "openrouter/~deepseek/deepseek-flash-latest",
+  "track": {
+    "mood": false,
+    "outfit": false
+  }
+}

@@ -1,0 +1,501 @@
+[WORLD: Lindgården]
+Setting: Lindgården, the Lind family's summer estate on a wooded island in Lake Mälaren, Sweden; Midsummer Eve, June 1956
+Tone: bright and lovely on the surface, sour underneath; white nights, strawberries, schnapps songs and old family grudges
+Why nobody leaves: a thunderstorm on the lake has stopped the steamboat Ellen until Monday, and lightning brought down the telephone line; the only boats left are two rowing boats nobody would take out in this wind
+Common knowledge: Gustaf Lind owns the Lind timber mill and the whole island; he has had two wives and quarrels with all his children; every Midsummer the family dances round the maypole at five, eats at seven, sings until the fiddler stops, and someone always swims from the sauna at midnight for luck
+The day: 10:00 the women and Doris pick flowers and birch leaves; 13:00 the maypole is dressed and raised in the meadow; 17:00 dancing round the maypole to Anton's fiddle; 19:00 dinner on the veranda: pickled herring, new potatoes with dill, smoked salmon, wild strawberries with cream, aquavit with a song before every glass; about 21:00 Nils fires the sauna; about 22:00 the first thunder, and the party stays inside the glassed-in veranda; 22:30 heavy rain begins; about midnight Anton stops playing and the party breaks up; about 01:00 the rain stops
+Weather and light: a hot still afternoon, then thunder from about 22:00 and heavy rain from 22:30 until about 01:00; after the rain a calm white night that never gets fully dark, mist on the water, dew on the grass from about 00:30; sunrise just before 03:30; the telephone line came down with the first lightning
+
+[RULES]
+Victim: Gustaf Lind
+Difficulty: medium
+Detective: Karl Ödman
+Doctor: Sven Rosell
+
+[NPC: Gustaf Lind]
+--- public ---
+Role: owner of the Lind timber mill and of Lindgården; head of the family
+Look: 68, tall and stooped, white moustache, linen suit, a silver-topped walking stick
+Personality: generous in public, cruel in private; enjoys making his family wait for his decisions
+Relationships: Ingeborg Lind - his second wife; Erik Lind - his son, runs the mill; Margit Lind-Hedlund - his daughter; Johan Hedlund - his son-in-law and lawyer; Signe Ek - his housekeeper for thirty years
+Routine: up at 07:00, letters in his study until noon, a nap at 14:00, at the head of the table from 19:00, always the last to leave the veranda
+Schedule: 07:00-12:00 letters in his study; 14:00-15:00 his nap; 17:00-19:00 watches the dancing from a chair by the maypole; 19:00 to about midnight at the head of the table on the veranda; about midnight the last to leave the veranda
+Sleeps: his dressing room next to the big bedroom upstairs in the main house, alone
+Belongings: a silver-topped walking stick he leaves in the veranda umbrella stand when he sits down; a gold pocket watch; his own engraved schnapps glass, which nobody else may use; the study key on his watch chain
+--- private ---
+Marks: none (fixed victim)
+Weak point: meant to sign a new will on Monday, and had told everyone a different story about who would lose by it
+
+[NPC: Ingeborg Lind]
+--- public ---
+Role: Gustaf's second wife, once an actress at the Royal Dramatic Theatre
+Look: 45, auburn hair pinned up, red lipstick, a white summer dress, a cigarette holder she never uses
+Personality: charming and theatrical, sharp-tongued when bored, plays the perfect hostess
+Relationships: Gustaf Lind - husband of twelve years; Erik Lind - stepson, they dislike each other; Margit Lind-Hedlund - stepdaughter, cool and polite; Doris Wallin - likes her, they share lipstick
+Routine: breakfast in bed at 09:00, on the veranda from 15:00, leads the songs at dinner from 19:00, goes up at 23:30 with her sleeping powder
+Schedule: 09:00 breakfast in bed; 13:00 helps dress the maypole; 15:00-17:00 on the veranda; 17:00-19:00 dances round the maypole; 19:00-23:30 dinner, leading the songs; 23:30 goes up with her sleeping powder
+Sleeps: the big bedroom upstairs in the main house, alone (Gustaf sleeps in his dressing room)
+Belongings: a pearl necklace; silk scarves she keeps in the hall bureau; an ivory cigarette holder; a red lipstick in a gold case; a pharmacy tin of sleeping powder in the upstairs bathroom cabinet; letters she keeps out of sight
+--- private ---
+Marks: left-handed, has sleeping powder, wears red lipstick, loses by the new will
+Weak point: writes in secret to an old lover in Gothenburg and has packed a suitcase to leave Gustaf after Midsummer
+Tells: laughs a little too brightly and touches her necklace
+
+[NPC: Erik Lind]
+--- public ---
+Role: Gustaf's son; manages the Lind timber mill
+Look: 40, sunburnt, rolled shirtsleeves, smells of tobacco and engine oil
+Personality: blunt and restless, eager to please his father and resentful that he never can
+Relationships: Gustaf Lind - father; Doris Wallin - fiancée; Margit Lind-Hedlund - sister; Nils Ek - grew up with him on the island
+Routine: checks the boats at the jetty at 08:00, out on the water or at the mill accounts by day, smokes on the jetty after dinner until late
+Schedule: 08:00 checks the boats; 10:00-12:00 the mill accounts in the study with his father; 13:00 raises the maypole with Nils; 17:00-19:00 dances with Doris; 19:00-23:00 dinner; 23:00 smokes under the veranda eaves, then says goodnight
+Sleeps: his boyhood room upstairs in the main house, alone
+Belongings: a packet of Mild cigarettes and a box of matches; a ring of keys for the mill, his car and the boathouse; a pocket knife; a folded letter from the bank he keeps in his jacket
+--- private ---
+Marks: smokes cigarettes, handles boats, has the boathouse key, owes money, loses by the new will
+Weak point: has borrowed against the mill without telling his father, and the bank wants its money in July
+Tells: cracks his knuckles and changes the subject to the weather
+
+[NPC: Margit Lind-Hedlund]
+--- public ---
+Role: Gustaf's daughter; a doctor with her own practice in Stockholm
+Look: 38, short dark hair, sensible shoes, a doctor's bag she never leaves in her room
+Personality: dry, observant, quietly furious with her father since her mother died
+Relationships: Gustaf Lind - father; Johan Hedlund - husband; Erik Lind - brother; Ingeborg Lind - stepmother
+Routine: an early swim at 06:30, reads in the garden by day, at dinner from 19:00, swims from the sauna at midnight every Midsummer
+Schedule: 06:30 her early swim; 10:00-12:00 picks flowers with the women; the afternoon reading in the garden; 17:00-19:00 dances in her flower crown; 19:00-23:30 dinner; says she will swim from the sauna at midnight, as every Midsummer
+Sleeps: the guest cottage, with Johan
+Belongings: a black doctor's bag (stethoscope, bandages, a bottle of iodine, a box of sleeping-powder sachets); round reading glasses; a crown of cornflowers and daisies she made at the maypole
+--- private ---
+Marks: has sleeping powder, wore a flower crown, out after midnight
+Weak point: her practice is in debt, and she has been writing prescriptions for a wealthy patient who pays in cash and asks no questions
+Tells: answers a question with a question, and takes off her glasses to clean them
+
+[NPC: Johan Hedlund]
+--- public ---
+Role: Margit's husband; a Stockholm lawyer who draws up Gustaf's papers
+Look: 42, round spectacles, a three-piece suit even on Midsummer, a briar pipe
+Personality: careful, courteous, never says more than he must
+Relationships: Margit Lind-Hedlund - wife; Gustaf Lind - father-in-law and client; Erik Lind - they play cards
+Routine: works on papers in the guest cottage until 15:00, at dinner from 19:00, smokes his pipe on the jetty before bed around 23:00
+Schedule: until 15:00 papers in the guest cottage; 17:00-19:00 watches the dancing; 19:00-23:00 dinner; 23:00 a pipe under the veranda eaves, then back to the guest cottage
+Sleeps: the guest cottage, with Margit
+Belongings: a briar pipe and a tobacco pouch; a fountain pen; a leather briefcase of Gustaf's papers, kept locked in the guest cottage; a gold watch chain with no watch on it
+--- private ---
+Marks: smokes a pipe, owes money, knew about the new will
+Weak point: has lost client money at cards and borrowed from the Lind estate's account to cover it
+Tells: taps his pipe against his palm and speaks very slowly
+
+[NPC: Signe Ek]
+--- public ---
+Role: housekeeper at Lindgården for thirty years
+Look: 60, small and wiry, grey bun, apron always on, sleeves rolled
+Personality: brisk and loyal, sees everything and says little
+Relationships: Gustaf Lind - her employer; Nils Ek - her son; Lisa Ek - her niece, the kitchen maid
+Routine: in the summer kitchen from 05:30, serves dinner from 19:00, washes up until 22:30, then home to her cottage; keeps the boathouse key in the kitchen drawer
+Schedule: from 05:30 in the summer kitchen; 19:00-22:30 serves dinner and washes up with Lisa; 22:30 home to her cottage
+Sleeps: her cottage behind the summer kitchen, alone
+Belongings: a big apron with deep pockets; the housekeeping book; the kitchen keys; the boathouse key, kept in the kitchen drawer
+--- private ---
+Marks: has the boathouse key, small feet, knew about the new will
+Weak point: has taken small sums from the housekeeping money for years, and Gustaf found the book
+Tells: wipes her hands on her apron again and again
+
+[NPC: Nils Ek]
+--- public ---
+Role: Signe's son; handyman and boatman on the estate
+Look: 35, big hands, cap pushed back, a clay pipe in his breast pocket
+Personality: slow-spoken and kind, stubborn as a rock
+Relationships: Signe Ek - mother; Erik Lind - grew up together; Gustaf Lind - his employer
+Routine: chops wood and mends the jetty in the morning, fires the sauna at 21:00, sleeps in the boathouse loft in summer
+Schedule: the morning chopping wood and mending the jetty; 13:00 raises the maypole with Erik; 17:00-19:00 at the dancing; supper in the summer kitchen; 21:00 fires the sauna and tends it; 22:30 goes in out of the rain
+Sleeps: the boathouse loft, alone
+Belongings: a clay pipe and a tin of tobacco; a knife on his belt; a hurricane lantern; his own spare key to the boathouse padlock; work gloves
+--- private ---
+Marks: left-handed, handles boats, smokes a pipe, out after midnight
+Weak point: sells the estate's timber on the side to a dealer across the lake
+Tells: goes silent and looks out at the water
+
+[NPC: Doris Wallin]
+--- public ---
+Role: Erik's fiancée, a young photographer from Stockholm on her first visit
+Look: 26, blonde curls, red lipstick, slacks, a Rolleiflex camera on a strap
+Personality: bright, curious, asks everyone questions and laughs easily
+Relationships: Erik Lind - fiancé; Ingeborg Lind - friendly; Gustaf Lind - he made a fuss of her
+Routine: photographs the house and the lake by day, dances at the maypole at 17:00, at dinner from 19:00, out in the white night with her camera after
+Schedule: 10:00-12:00 picks flowers with the women; the afternoon photographing the house and the lake; 17:00-19:00 dances round the maypole; 19:00-23:30 dinner; says she will photograph the white night when the rain stops
+Sleeps: the blue guest room in the main house, alone
+Belongings: a Rolleiflex camera and rolls of film; a small notebook and a pencil; a red lipstick; a packet of Mild cigarettes; a crown of cornflowers and daisies
+--- private ---
+Marks: smokes cigarettes, small feet, wears red lipstick, wore a flower crown
+Weak point: is not a photographer but a newspaper reporter, writing about a fatal accident at the Lind mill that Gustaf paid to keep quiet
+Tells: lifts her camera between herself and whoever she is talking to
+
+[NPC: Lisa Ek]
+--- public ---
+Role: kitchen maid at Lindgården, Signe's niece
+Look: 19, freckles, plaits, flour on her hands
+Personality: chatty, loves a secret, terrified of Signe
+Relationships: Signe Ek - her aunt; Nils Ek - her cousin
+Routine: in the summer kitchen from 06:00 until the washing-up is done at 22:30, sleeps in the attic of the main house
+Sees: from her attic window, the veranda and the summer kitchen, 22:30-01:30
+Belongings: a flour-sack apron; a basket for strawberries
+
+[NPC: Anton Berg]
+--- public ---
+Role: the fiddler, hired every Midsummer from the village across the lake
+Look: 70, wiry, one tooth missing, a fiddle case held together with string
+Personality: merry, nosy, remembers every quarrel of the last fifty years
+Relationships: Gustaf Lind - has played for him for forty Midsummers
+Routine: plays at the maypole from 17:00, at the dinner table from 19:00 until midnight, sleeps in the hay barn
+Sees: from the hay barn door after he stops playing, the maypole meadow and the lake path, 00:00-03:00
+Belongings: a fiddle in a case held together with string; spare strings; a flask of aquavit
+
+[NPC: Elsa Gran]
+--- public ---
+Role: neighbour from the next island, rowed over for Midsummer and stayed for the storm
+Look: 65, spinster's black dress, a big straw hat, opera glasses on a cord
+Personality: sweet-voiced, poisonous, never forgets a slight
+Relationships: Gustaf Lind - they were nearly engaged once; Ingeborg Lind - cannot stand her
+Routine: on the veranda with her opera glasses from 15:00, at dinner from 19:00, in the guest room by 23:00
+Sees: from her guest-room window with her opera glasses, the lake path and the jetty, 23:00-02:00
+Belongings: opera glasses on a cord; a big straw hat; a handbag with smelling salts
+
+[NPC: Hugo Stålhammar]
+--- public ---
+Role: retired army major, Gustaf's oldest friend
+Look: 72, ramrod back, white side-whiskers, medals on Midsummer
+Personality: loud, sentimental, deaf in one ear
+Relationships: Gustaf Lind - friends since school; Margit Lind-Hedlund - her godfather
+Routine: on the veranda with a cigar from 15:00, at dinner from 19:00, asleep in his chair by 23:00
+Belongings: cigars in a leather case; his medals; an ear trumpet he refuses to use
+
+[NPC: Bengt Holm]
+--- public ---
+Role: farmhand on the estate
+Look: 50, red neck, braces, wooden clogs
+Personality: says very little, notices boats and weather
+Relationships: Nils Ek - works with him; Signe Ek - she feeds him
+Routine: milks at 05:00 and 17:00, mends fences by day, smokes by the barn at night
+Sees: smoking at the barn door, the maypole meadow and the hay barn, 22:00-00:30
+Belongings: wooden clogs; a pouch of snuff; a lantern for the barn
+
+[NPC: Sven Rosell]
+--- public ---
+Role: the provincial doctor from Strängnäs, Hugo's guest for Midsummer, stranded by the storm like everyone else
+Look: 60, round and pink, white linen jacket, gold-rimmed spectacles, a battered black medical bag
+Personality: calm, kind, precise; says only what he can prove
+Relationships: Hugo Stålhammar - old friend from the army, who brought him; Gustaf Lind - a guest at his table for the first time; Margit Lind-Hedlund - knows her as a colleague
+Routine: on the veranda with Hugo from 15:00, at dinner from 19:00, in the second guest room of the main house by midnight
+Belongings: a black medical bag with a stethoscope, a thermometer and instruments; a pocket watch; a pipe he never lights
+
+[LOCATION: The main house]
+Description: big yellow wooden house with white corners; dark hall with antlers, a drawing room with a piano, Gustaf's study full of ledgers and a tiled stove
+Who goes there: Gustaf (study, mornings); Ingeborg (upstairs); Lisa (attic); everyone at dinner
+Connected to: The veranda, The summer kitchen, The lake path
+Searchable: Gustaf's study desk, the study stove, the hall bureau, the upstairs bathroom cabinet, the drawing room
+Things here: in the hall, antlers, rubber boots and a barometer; in Gustaf's study, a big oak desk with ledgers, a blotter, letters and an inkwell, and a cold tiled stove with old ash; on the hall bureau, the visitors' book, a bowl of guest-room keys and the dead telephone, and in its top drawer Ingeborg's silk scarves, folded in a row; in the drawing room, a piano, sheet music, armchairs and a gramophone; in the upstairs bathroom cabinet, shaving things, cold cream, aspirin and a pharmacy tin of sleeping powder
+
+[LOCATION: The veranda]
+Description: long glassed-in veranda along the lake side of the main house, wicker chairs, the long dinner table under paper lanterns
+Who goes there: Ingeborg, Elsa and Hugo (afternoons); everyone (dinner from 19:00); Gustaf (last to leave)
+Connected to: The main house, The maypole meadow
+Searchable: under the wicker chairs, the sideboard, the window boxes, the umbrella stand, the long table
+Things here: the long table with a white cloth, the dinner's dirty glasses and plates, paper lanterns, wicker chairs with cushions; on the sideboard, the aquavit bottles, the song sheets and Gustaf's engraved glass; in the window boxes, red geraniums; by the door, an umbrella stand with umbrellas
+
+[LOCATION: The summer kitchen]
+Description: small red cottage beside the main house with a wood stove, copper pans and a long scrubbed table
+Who goes there: Signe (from 05:30); Lisa (from 06:00); Bengt (meals)
+Connected to: The main house, Signe's cottage
+Searchable: the kitchen drawer, the wood box, the larder shelf
+Things here: copper pans, a wood stove still warm, the long table with the leftover herring and potatoes; in the kitchen drawer, string, matches, candle ends and the house keys, the boathouse key among them; in the wood box, birch logs and kindling; on the larder shelf, jars of jam, butter, cream and a crate of aquavit
+
+[LOCATION: The maypole meadow]
+Description: open meadow between the house and the lake, the birch-leaf maypole in the middle, trampled grass and fallen flowers
+Who goes there: everyone (dancing at 17:00); Anton (plays here); Doris (photographs)
+Connected to: The veranda, The lake path, The hay barn
+Searchable: the foot of the maypole, the long grass by the fence, the musicians' bench
+Things here: the maypole wound with birch leaves and flowers, trampled grass, fallen flowers and ribbons; long wet grass and buttercups by the fence; the musicians' bench where Anton sits, empty beer bottles under it
+
+[LOCATION: The lake path]
+Description: narrow path through birch and juniper from the house down to the sauna and the jetty, dew-wet in the white night
+Who goes there: everyone on the way to the lake; Margit (midnight swim); Nils (evenings)
+Connected to: The main house, The maypole meadow, The sauna, The jetty
+Searchable: the birch roots by the bend, the juniper bushes, the wet grass by the path, the stone steps
+Things here: birch roots across the path at the bend, juniper bushes on both sides, wet grass and mud after the rain, a few fallen flowers from the dancing; old stone steps where the path drops to the shore
+
+[LOCATION: The sauna]
+Description: little grey log sauna at the water's edge with a wooden step down into the lake; a bench, birch whisks hung on nails
+Who goes there: Nils (fires it at 21:00); Margit and the midnight swimmers
+Connected to: The lake path, The jetty
+Searchable: the sauna bench, the changing room hooks, the wet sand by the step, the woodpile
+Things here: the stove and its stones, a water bucket and ladle, birch whisks on nails; wooden scoops on the sauna bench; bathrobes and towels on the changing room hooks; the wooden step down into the lake, wet sand at its foot; a woodpile of split birch against the wall
+
+[LOCATION: The jetty]
+Description: long wooden jetty into the lake, two rowing boats tied up, a bench at the end where the men smoke
+Who goes there: Erik (mornings, after dinner); Johan (before bed); Nils (boats); Bengt (weather)
+Connected to: The lake path, The sauna, The boathouse
+Searchable: the mooring posts, the rowing boats, under the bench, the end of the jetty, the bathing ladder
+Things here: two green rowing boats tied up, each with a bailer and a pair of oars in it; mooring posts with ropes; the smokers' bench at the end, a tin can for ashes under it; the end of the jetty, where the planks are worn smooth; an iron bathing ladder down into the water; mist on the water
+
+[LOCATION: The boathouse]
+Description: tarred boathouse at the end of the shore with oars on the walls, fishing nets, and Nils's bed in the loft
+Who goes there: Nils (sleeps in the loft); Erik (boats)
+Connected to: The jetty
+Searchable: the oar rack, the loft, the net pile, the boathouse padlock
+Things here: oars on the oar rack, two pegs for each; a pile of fishing nets, buoys, a tin of tar, life rings; a ladder to the loft, where Nils sleeps on a straw mattress with a blanket and a lantern; an iron padlock on the door
+
+[LOCATION: The guest cottage]
+Description: white cottage in the orchard where Johan and Margit stay, a writing table covered in papers
+Who goes there: Johan and Margit (sleep here); Johan (works mornings)
+Connected to: The main house
+Searchable: the writing table, the wardrobe, the waste-paper basket
+Things here: two narrow beds and open suitcases; the writing table covered in Johan's papers, with ink and a blotter; Johan's suits and Margit's dresses in the wardrobe; crumpled drafts and pipe ash in the waste-paper basket
+
+[LOCATION: Signe's cottage]
+Description: tiny grey cottage behind the summer kitchen with geraniums in the window and a rag rug
+Who goes there: Signe (nights); Lisa (visits)
+Connected to: The summer kitchen
+Searchable: the dresser, the sewing box, under the bed
+Things here: geraniums in the window, a rag rug, a coffee pot on the stove; linen, Sunday clothes and an old Bible in the dresser; thread, needles and buttons in the sewing box; a tin trunk under the bed
+
+[LOCATION: The hay barn]
+Description: big red barn beyond the meadow, half-full of last year's hay, where Anton sleeps and Bengt smokes
+Who goes there: Anton (sleeps here); Bengt (evenings)
+Connected to: The maypole meadow
+Searchable: the hayloft, the tool corner, the barn door
+Things here: last year's hay, Anton's blanket and fiddle case in the hayloft; rakes, scythes, a grindstone and tools on hooks along the wall in the tool corner; the big barn door left half open for air
+
+[WEAPON: Sleeping powder]
+Method: sleeping powder stirred into his schnapps glass, then held under the water at the sauna step while he was too drowsy to fight
+Kept at: The main house, the upstairs bathroom cabinet
+Who can get it: anyone in the main house can open the bathroom cabinet; Margit carries more in her doctor's bag
+Missing sign: the pharmacy tin of sleeping powder stands open in the cabinet, its lid beside it, white powder spilled on the glass shelf, the tin far emptier than it should be
+Ends up: The veranda, the sideboard
+Description: Gustaf's engraved schnapps glass, rinsed in a hurry, a cloudy white film dried in the bottom
+Picture: an engraved schnapps glass pushed in among dirty glasses on a sideboard, rinsed in a hurry, a faint chalky ring dried in the bottom, a few drops of water still on the outside
+
+[WEAPON: An oar]
+Method: a blow to the head with an oar on the jetty, then into the water
+Kept at: The boathouse, the oar rack
+Who can get it: whoever has a boathouse key (the one in the kitchen drawer, Erik's on his key ring, Nils's own), or anyone who finds the boathouse open
+Missing sign: one oar is gone from the oar rack, its two pegs empty, while the oars beside it hang dry and dusty
+Ends up: The jetty, the rowing boats
+Description: an oar lying across the bottom of a rowing boat, wet to the handle, a corner of the blade splintered and stained dark
+Picture: an old wooden oar lying crooked in the bottom of a rowing boat, rain water around it, one corner of the blade freshly splintered, pale wood showing, a darker stain soaked into the grain
+
+[WEAPON: Gustaf's walking stick]
+Method: pushed off the end of the jetty into deep water, his own walking stick held out of his reach until he went under
+Kept at: The veranda, the umbrella stand
+Who can get it: anyone on the veranda; Gustaf always leaves it in the umbrella stand when he sits down
+Missing sign: the umbrella stand by the veranda door holds only umbrellas; the silver-topped walking stick that always stands there is gone
+Ends up: The sauna, the wet sand by the step
+Description: a silver-topped walking stick lying half in the water by the sauna step, the silver knob scratched, wet to the handle
+Picture: a walking stick lying half in the shallows by a wooden step, the silver knob dulled and scratched, wet sand and a strand of lake weed caught on it
+
+[WEAPON: A silk scarf]
+Method: strangled from behind with a silk scarf on the lake path, then rolled into the water by the sauna
+Kept at: The main house, the hall bureau
+Who can get it: anyone passing through the hall; the scarves are Ingeborg's, and she lends them to Doris
+Missing sign: the hall bureau's top drawer stands half open; one silk scarf is gone, leaving a gap in the neat folded row
+Ends up: The lake path, the birch roots by the bend
+Description: a long white silk scarf caught on the birch roots, wet through and twisted tight like a rope
+Picture: a pale silk scarf, wet through and wrung into creases, half trodden into the mud between birch roots, one end snagged and frayed
+
+[WEAPON: A wood axe]
+Method: a blow with the back of a wood axe on the lake path, then dragged into the water
+Kept at: The hay barn, the tool corner
+Who can get it: anyone; the barn door stands half open all summer, and Nils uses the axe every morning
+Missing sign: two hooks in the tool corner are empty, and a pale axe-shaped outline shows on the dusty boards behind them
+Ends up: The lake path, the juniper bushes
+Description: a wood axe pushed deep into the juniper, the back of its head stained dark, its handle wet
+Picture: a wood axe half hidden in a juniper bush, only the worn handle showing, the iron head dulled with old rust and a darker patch on its back, needles and raindrops on it
+
+[CLUE: Smudged letter]
+Type: document
+Found at: The main house, The guest cottage
+Description: an unfinished letter to the lawyer, "Monday is too late", the ink smeared along its left edge as if the writing hand dragged through it
+Can point to: left-handed
+Picture: an unfinished letter on a cluttered desk, a few lines of hurried handwriting, the ink blurred into a grey smear along the left side where a hand dragged through it, a pen lying across it
+
+[CLUE: Empty powder paper]
+Type: object
+Found at: The main house, The veranda
+Description: a small folded paper sachet of sleeping powder, empty, a few white grains caught in the crease
+Can point to: has sleeping powder
+Picture: a small crumpled square of thin pharmacy paper, opened and creased, a few white grains stuck in the fold, lying among crumbs and a dropped napkin
+
+[CLUE: Lipstick on a glass]
+Type: trace
+Found at: The veranda, The jetty
+Description: a schnapps glass with a print of red lipstick on the rim and a sweet smell of aquavit
+Can point to: wears red lipstick
+Picture: a small stemmed schnapps glass, nearly empty, standing among crumbs on a table; one side of its rim is smeared with a thin, broken streak of waxy red where someone drank, rubbed thin and uneven, the glass dulled with greasy smudges, a thin film of aquavit in the bottom
+
+[CLUE: Half-burned page]
+Type: document
+Found at: The main house
+Description: a corner of a typed page in the cold study stove, only "shall no longer inherit" still readable
+Can point to: loses by the new will
+Picture: a curled, blackened scrap of a typed page lying in grey ash, the edges crumbling, a few typed words still showing in the brown unburnt middle
+
+[CLUE: Cigarette ends]
+Type: trace
+Found at: The jetty, The maypole meadow
+Description: two cigarette ends of the Mild brand, ground into the grass
+Can point to: smokes cigarettes
+Picture: two cigarette ends trodden into wet grass, flattened and split, the paper soaked grey, a little loose tobacco around them
+
+[CLUE: A sailor's knot]
+Type: trace
+Found at: The jetty
+Description: one rowing boat is tied up with a neat sailor's knot, where the household always ties a loose loop; the rope is dry, so it was tied after the rain stopped
+Can point to: handles boats
+When: the rope was dry, so it was tied after the rain stopped at about 01:00
+Picture: a rough wet rope wound round a weathered mooring post and finished with a neat, tight knot, unlike the loose loops on the other posts, the rope frayed and dark with water
+
+[CLUE: Open padlock]
+Type: trace
+Found at: The boathouse
+Description: the boathouse padlock hangs open, unforced, and the key is not in its place in the kitchen drawer
+Can point to: has the boathouse key
+Picture: an old iron padlock hanging open on its hasp against a tarred door, the shackle unbroken and the keyhole clean, rust streaks on the wood below
+
+[CLUE: Pawn ticket]
+Type: document
+Found at: The guest cottage, The veranda
+Description: a Stockholm pawnbroker's ticket for a gold pocket watch, dated last month
+Can point to: owes money
+Picture: a creased pawn ticket with a stamped number, its corner torn, lying half under a gold watch chain that ends in an empty clasp
+
+[CLUE: Crushed flower crown]
+Type: object
+Found at: The lake path, The sauna
+Description: cornflowers and daisies from a Midsummer flower crown, trampled into the path
+Can point to: wore a flower crown
+Picture: a few cornflowers and daisies from a flower crown, wilted and bruised, pressed into the mud of a path, a broken twist of stems among them
+
+[CLUE: Trail in the dew]
+Type: trace
+Found at: The lake path, The maypole meadow
+Description: a dark trail through the dewy grass from the lake towards the house, made after the dew fell
+Can point to: out after midnight
+When: the dew fell after midnight, so the trail was made after about 00:30
+Picture: a trail of darker grass where someone walked through heavy dew, the blades knocked flat and green, uneven steps fading toward the house in the pale night
+
+[CLUE: Pipe dottle]
+Type: trace
+Found at: The jetty, The boathouse
+Description: a little heap of burnt pipe tobacco knocked out on a post, still smelling of it
+Can point to: smokes a pipe
+Picture: a little clot of burnt-out pipe tobacco knocked out on the top of a weathered post, black and grey flakes, a few blown along the grain
+
+[CLUE: Small bare footprints]
+Type: trace
+Found at: The sauna, The lake path
+Description: small bare footprints in the wet sand by the sauna step
+Can point to: small feet
+Picture: small bare footprints in wet sand by the water, half filled with water, the toes smudged where someone slipped
+
+[CLUE: Someone knew]
+Type: overheard
+Found at: The summer kitchen
+Description: someone was heard on Friday saying "the will is signed on Monday, and then it is too late for them"
+Can point to: knew about the new will
+
+[CLUE: Snapped fiddle string]
+Type: object
+Found at: The maypole meadow, The hay barn
+Description: a snapped fiddle string coiled in the grass
+Picture: a snapped fiddle string, thin and kinked, lying in a loose curl in trampled grass with a fallen flower
+
+[CLUE: Spilled strawberries]
+Type: object
+Found at: The veranda, The summer kitchen
+Description: a bowl of wild strawberries knocked over, the berries trodden flat
+Picture: a bowl lying on its side on the floorboards, wild strawberries spilled out and a few squashed flat, red juice smeared where someone stepped
+
+[CLUE: Wet towel]
+Type: object
+Found at: The sauna, The boathouse
+Description: a damp linen towel monogrammed GL, folded neatly on a bench
+Picture: a damp linen towel folded too neatly on a wet sauna bench, a small embroidered monogram in one corner, the cloth grey with lake water at the edges
+
+[GOSSIP: The new will]
+About: Gustaf Lind
+Says: Gustaf has sent for the lawyer to change his will on Monday, and someone in this family is going to be cut out
+Heard from: Elsa Gran, The summer kitchen
+Truth: true
+Start: yes
+
+[GOSSIP: The midnight swim]
+About: Gustaf Lind
+Says: this year Gustaf swore he would swim from the sauna at midnight himself, for luck, at his age
+Heard from: Anton Berg, The maypole meadow
+Truth: true
+Start: yes
+
+[GOSSIP: Erik's bank]
+About: Erik Lind
+Says: the bank in Västerås has been asking after Erik, and not to wish him a happy Midsummer
+Heard from: Anton Berg, The jetty
+
+[GOSSIP: Ingeborg's letters]
+About: Ingeborg Lind
+Says: the mistress gets letters from Gothenburg that she reads in the bathroom and burns
+Heard from: Lisa Ek, The summer kitchen
+
+[GOSSIP: Light in the boathouse]
+About: The boathouse
+Says: there was a lantern moving in the boathouse long after everyone had gone to bed, and the door was shut again in the morning
+Heard from: Bengt Holm, The hay barn
+Can point to: has the boathouse key
+
+[GOSSIP: Margit's practice]
+About: Margit Lind-Hedlund
+Says: Margit's practice in Stockholm has more debts than patients, and she came to ask her father for money
+Heard from: Hugo Stålhammar, The veranda
+
+[GOSSIP: The photographer]
+About: Doris Wallin
+Says: that girl asks far too many questions about the mill for someone who takes pictures of birch trees
+Heard from: Elsa Gran, The veranda
+
+[GOSSIP: Johan at cards]
+About: Johan Hedlund
+Says: Johan lost a great deal at cards in Stockholm this spring, and not all of it was his own money
+Heard from: Hugo Stålhammar, The guest cottage
+
+[GOSSIP: Signe's book]
+About: Signe Ek
+Says: Gustaf found something in the housekeeping book last week and shouted at Signe behind a closed door
+Heard from: Lisa Ek, Signe's cottage
+
+[GOSSIP: Nils's timber]
+About: Nils Ek
+Says: timber from the north wood has been going across the lake at night, and it isn't Gustaf selling it
+Heard from: Bengt Holm, The boathouse
+
+[GOSSIP: Oars in the night]
+About: The jetty
+Says: after the rain stopped somebody was down at the jetty with a boat; you could hear the oars knock and the rope creak, and whoever it was knew what they were doing
+Heard from: Bengt Holm, The jetty
+Can point to: handles boats
+
+[GOSSIP: Pipe smoke on the jetty]
+About: The jetty
+Says: long after the fiddle stopped, somebody sat on the jetty bench smoking a pipe; you could smell it all the way up the path
+Heard from: Anton Berg, The hay barn
+Can point to: smokes a pipe
+
+[GOSSIP: Lipstick in the kitchen]
+About: The summer kitchen
+Says: one of the ladies came into the kitchen for water very late, lipstick still on, as if she had not been to bed at all
+Heard from: Lisa Ek, The summer kitchen
+Can point to: wears red lipstick
+
+[GOSSIP: A crown going down to the lake]
+About: The lake path
+Says: from the guest-room window someone saw a girl's flower crown going down the lake path after midnight, pale in the white night
+Heard from: Elsa Gran, The main house
+Can point to: wore a flower crown

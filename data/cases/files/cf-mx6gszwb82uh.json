@@ -1,0 +1,762 @@
+{
+  "v": 1,
+  "id": "cf-mx6gszwb82uh",
+  "name": "Lindgården",
+  "worldId": "w-mx6gszwb4llh",
+  "world": {
+    "setting": "Lindgården, the Lind family's summer estate on a wooded island in Lake Mälaren, Sweden; Midsummer Eve, June 1956",
+    "tone": "bright and lovely on the surface, sour underneath; white nights, strawberries, schnapps songs and old family grudges",
+    "why": "a thunderstorm on the lake has stopped the steamboat Ellen until Monday, and lightning brought down the telephone line; the only boats left are two rowing boats nobody would take out in this wind",
+    "common": "Gustaf Lind owns the Lind timber mill and the whole island; he has had two wives and quarrels with all his children; every Midsummer the family dances round the maypole at five, eats at seven, sings until the fiddler stops, and someone always swims from the sauna at midnight for luck",
+    "day": "10:00 the women and Doris pick flowers and birch leaves; 13:00 the maypole is dressed and raised in the meadow; 17:00 dancing round the maypole to Anton's fiddle; 19:00 dinner on the veranda: pickled herring, new potatoes with dill, smoked salmon, wild strawberries with cream, aquavit with a song before every glass; about 21:00 Nils fires the sauna; about 22:00 the first thunder, and the party stays inside the glassed-in veranda; 22:30 heavy rain begins; about midnight Anton stops playing and the party breaks up; about 01:00 the rain stops",
+    "weather": "a hot still afternoon, then thunder from about 22:00 and heavy rain from 22:30 until about 01:00; after the rain a calm white night that never gets fully dark, mist on the water, dew on the grass from about 00:30; sunrise just before 03:30; the telephone line came down with the first lightning"
+  },
+  "people": {
+    "n2": {
+      "marks": [],
+      "weak": "meant to sign a new will on Monday, and had told everyone a different story about who would lose by it",
+      "tells": "",
+      "schedule": "07:00-12:00 letters in his study; 14:00-15:00 his nap; 17:00-19:00 watches the dancing from a chair by the maypole; 19:00 to about midnight at the head of the table on the veranda; about midnight the last to leave the veranda",
+      "sleeps": "his dressing room next to the big bedroom upstairs in the main house, alone"
+    },
+    "n3": {
+      "marks": [
+        "left-handed",
+        "has sleeping powder",
+        "wears red lipstick",
+        "loses by the new will"
+      ],
+      "weak": "writes in secret to an old lover in Gothenburg and has packed a suitcase to leave Gustaf after Midsummer",
+      "tells": "laughs a little too brightly and touches her necklace",
+      "schedule": "09:00 breakfast in bed; 13:00 helps dress the maypole; 15:00-17:00 on the veranda; 17:00-19:00 dances round the maypole; 19:00-23:30 dinner, leading the songs; 23:30 goes up with her sleeping powder",
+      "sleeps": "the big bedroom upstairs in the main house, alone (Gustaf sleeps in his dressing room)"
+    },
+    "n4": {
+      "marks": [
+        "smokes cigarettes",
+        "handles boats",
+        "has the boathouse key",
+        "owes money",
+        "loses by the new will"
+      ],
+      "weak": "has borrowed against the mill without telling his father, and the bank wants its money in July",
+      "tells": "cracks his knuckles and changes the subject to the weather",
+      "schedule": "08:00 checks the boats; 10:00-12:00 the mill accounts in the study with his father; 13:00 raises the maypole with Nils; 17:00-19:00 dances with Doris; 19:00-23:00 dinner; 23:00 smokes under the veranda eaves, then says goodnight",
+      "sleeps": "his boyhood room upstairs in the main house, alone"
+    },
+    "n5": {
+      "marks": [
+        "has sleeping powder",
+        "wore a flower crown",
+        "out after midnight"
+      ],
+      "weak": "her practice is in debt, and she has been writing prescriptions for a wealthy patient who pays in cash and asks no questions",
+      "tells": "answers a question with a question, and takes off her glasses to clean them",
+      "schedule": "06:30 her early swim; 10:00-12:00 picks flowers with the women; the afternoon reading in the garden; 17:00-19:00 dances in her flower crown; 19:00-23:30 dinner; says she will swim from the sauna at midnight, as every Midsummer",
+      "sleeps": "the guest cottage, with Johan"
+    },
+    "n6": {
+      "marks": [
+        "smokes a pipe",
+        "owes money",
+        "knew about the new will"
+      ],
+      "weak": "has lost client money at cards and borrowed from the Lind estate's account to cover it",
+      "tells": "taps his pipe against his palm and speaks very slowly",
+      "schedule": "until 15:00 papers in the guest cottage; 17:00-19:00 watches the dancing; 19:00-23:00 dinner; 23:00 a pipe under the veranda eaves, then back to the guest cottage",
+      "sleeps": "the guest cottage, with Margit"
+    },
+    "n7": {
+      "marks": [
+        "has the boathouse key",
+        "small feet",
+        "knew about the new will"
+      ],
+      "weak": "has taken small sums from the housekeeping money for years, and Gustaf found the book",
+      "tells": "wipes her hands on her apron again and again",
+      "schedule": "from 05:30 in the summer kitchen; 19:00-22:30 serves dinner and washes up with Lisa; 22:30 home to her cottage",
+      "sleeps": "her cottage behind the summer kitchen, alone"
+    },
+    "n8": {
+      "marks": [
+        "left-handed",
+        "handles boats",
+        "smokes a pipe",
+        "out after midnight"
+      ],
+      "weak": "sells the estate's timber on the side to a dealer across the lake",
+      "tells": "goes silent and looks out at the water",
+      "schedule": "the morning chopping wood and mending the jetty; 13:00 raises the maypole with Erik; 17:00-19:00 at the dancing; supper in the summer kitchen; 21:00 fires the sauna and tends it; 22:30 goes in out of the rain",
+      "sleeps": "the boathouse loft, alone"
+    },
+    "n9": {
+      "marks": [
+        "smokes cigarettes",
+        "small feet",
+        "wears red lipstick",
+        "wore a flower crown"
+      ],
+      "weak": "is not a photographer but a newspaper reporter, writing about a fatal accident at the Lind mill that Gustaf paid to keep quiet",
+      "tells": "lifts her camera between herself and whoever she is talking to",
+      "schedule": "10:00-12:00 picks flowers with the women; the afternoon photographing the house and the lake; 17:00-19:00 dances round the maypole; 19:00-23:30 dinner; says she will photograph the white night when the rain stops",
+      "sleeps": "the blue guest room in the main house, alone"
+    },
+    "n10": {
+      "marks": [],
+      "weak": "",
+      "tells": "",
+      "sees": {
+        "text": "from her attic window, the veranda and the summer kitchen, 22:30-01:30",
+        "places": [
+          "n16",
+          "n17"
+        ],
+        "from": "22:30",
+        "to": "01:30"
+      }
+    },
+    "n11": {
+      "marks": [],
+      "weak": "",
+      "tells": "",
+      "sees": {
+        "text": "from the hay barn door after he stops playing, the maypole meadow and the lake path, 00:00-03:00",
+        "places": [
+          "n18",
+          "n19",
+          "n25"
+        ],
+        "from": "00:00",
+        "to": "03:00"
+      }
+    },
+    "n12": {
+      "marks": [],
+      "weak": "",
+      "tells": "",
+      "sees": {
+        "text": "from her guest-room window with her opera glasses, the lake path and the jetty, 23:00-02:00",
+        "places": [
+          "n19",
+          "n21"
+        ],
+        "from": "23:00",
+        "to": "02:00"
+      }
+    },
+    "n13": {
+      "marks": [],
+      "weak": "",
+      "tells": ""
+    },
+    "n14": {
+      "marks": [],
+      "weak": "",
+      "tells": "",
+      "sees": {
+        "text": "smoking at the barn door, the maypole meadow and the hay barn, 22:00-00:30",
+        "places": [
+          "n18",
+          "n25"
+        ],
+        "from": "22:00",
+        "to": "00:30"
+      }
+    },
+    "n26": {
+      "marks": [],
+      "weak": "",
+      "tells": ""
+    }
+  },
+  "places": {
+    "n15": {
+      "spots": [
+        "Gustaf's study desk",
+        "the study stove",
+        "the hall bureau",
+        "the upstairs bathroom cabinet",
+        "the drawing room"
+      ]
+    },
+    "n16": {
+      "spots": [
+        "under the wicker chairs",
+        "the sideboard",
+        "the window boxes",
+        "the umbrella stand",
+        "the long table"
+      ]
+    },
+    "n17": {
+      "spots": [
+        "the kitchen drawer",
+        "the wood box",
+        "the larder shelf"
+      ]
+    },
+    "n18": {
+      "spots": [
+        "the foot of the maypole",
+        "the long grass by the fence",
+        "the musicians' bench"
+      ]
+    },
+    "n19": {
+      "spots": [
+        "the birch roots by the bend",
+        "the juniper bushes",
+        "the wet grass by the path",
+        "the stone steps"
+      ]
+    },
+    "n20": {
+      "spots": [
+        "the sauna bench",
+        "the changing room hooks",
+        "the wet sand by the step",
+        "the woodpile"
+      ]
+    },
+    "n21": {
+      "spots": [
+        "the mooring posts",
+        "the rowing boats",
+        "under the bench",
+        "the end of the jetty",
+        "the bathing ladder"
+      ]
+    },
+    "n22": {
+      "spots": [
+        "the oar rack",
+        "the loft",
+        "the net pile",
+        "the boathouse padlock"
+      ]
+    },
+    "n23": {
+      "spots": [
+        "the writing table",
+        "the wardrobe",
+        "the waste-paper basket"
+      ]
+    },
+    "n24": {
+      "spots": [
+        "the dresser",
+        "the sewing box",
+        "under the bed"
+      ]
+    },
+    "n25": {
+      "spots": [
+        "the hayloft",
+        "the tool corner",
+        "the barn door"
+      ]
+    }
+  },
+  "clues": [
+    {
+      "id": "k1",
+      "name": "Smudged letter",
+      "type": "document",
+      "foundAt": [
+        "n15",
+        "n23"
+      ],
+      "text": "an unfinished letter to the lawyer, \"Monday is too late\", the ink smeared along its left edge as if the writing hand dragged through it",
+      "points": [
+        "left-handed"
+      ],
+      "when": "",
+      "picture": "an unfinished letter on a cluttered desk, a few lines of hurried handwriting, the ink blurred into a grey smear along the left side where a hand dragged through it, a pen lying across it"
+    },
+    {
+      "id": "k2",
+      "name": "Empty powder paper",
+      "type": "object",
+      "foundAt": [
+        "n15",
+        "n16"
+      ],
+      "text": "a small folded paper sachet of sleeping powder, empty, a few white grains caught in the crease",
+      "points": [
+        "has sleeping powder"
+      ],
+      "when": "",
+      "picture": "a small crumpled square of thin pharmacy paper, opened and creased, a few white grains stuck in the fold, lying among crumbs and a dropped napkin"
+    },
+    {
+      "id": "k3",
+      "name": "Lipstick on a glass",
+      "type": "trace",
+      "foundAt": [
+        "n16",
+        "n21"
+      ],
+      "text": "a schnapps glass with a print of red lipstick on the rim and a sweet smell of aquavit",
+      "points": [
+        "wears red lipstick"
+      ],
+      "when": "",
+      "picture": "a small stemmed schnapps glass, nearly empty, standing among crumbs on a table; one side of its rim is smeared with a thin, broken streak of waxy red where someone drank, rubbed thin and uneven, the glass dulled with greasy smudges, a thin film of aquavit in the bottom"
+    },
+    {
+      "id": "k4",
+      "name": "Half-burned page",
+      "type": "document",
+      "foundAt": [
+        "n15"
+      ],
+      "text": "a corner of a typed page in the cold study stove, only \"shall no longer inherit\" still readable",
+      "points": [
+        "loses by the new will"
+      ],
+      "when": "",
+      "picture": "a curled, blackened scrap of a typed page lying in grey ash, the edges crumbling, a few typed words still showing in the brown unburnt middle"
+    },
+    {
+      "id": "k5",
+      "name": "Cigarette ends",
+      "type": "trace",
+      "foundAt": [
+        "n21",
+        "n18"
+      ],
+      "text": "two cigarette ends of the Mild brand, ground into the grass",
+      "points": [
+        "smokes cigarettes"
+      ],
+      "when": "",
+      "picture": "two cigarette ends trodden into wet grass, flattened and split, the paper soaked grey, a little loose tobacco around them"
+    },
+    {
+      "id": "k6",
+      "name": "A sailor's knot",
+      "type": "trace",
+      "foundAt": [
+        "n21"
+      ],
+      "text": "one rowing boat is tied up with a neat sailor's knot, where the household always ties a loose loop; the rope is dry, so it was tied after the rain stopped",
+      "points": [
+        "handles boats"
+      ],
+      "when": "the rope was dry, so it was tied after the rain stopped at about 01:00",
+      "picture": "a rough wet rope wound round a weathered mooring post and finished with a neat, tight knot, unlike the loose loops on the other posts, the rope frayed and dark with water"
+    },
+    {
+      "id": "k7",
+      "name": "Open padlock",
+      "type": "trace",
+      "foundAt": [
+        "n22"
+      ],
+      "text": "the boathouse padlock hangs open, unforced, and the key is not in its place in the kitchen drawer",
+      "points": [
+        "has the boathouse key"
+      ],
+      "when": "",
+      "picture": "an old iron padlock hanging open on its hasp against a tarred door, the shackle unbroken and the keyhole clean, rust streaks on the wood below"
+    },
+    {
+      "id": "k8",
+      "name": "Pawn ticket",
+      "type": "document",
+      "foundAt": [
+        "n23",
+        "n16"
+      ],
+      "text": "a Stockholm pawnbroker's ticket for a gold pocket watch, dated last month",
+      "points": [
+        "owes money"
+      ],
+      "when": "",
+      "picture": "a creased pawn ticket with a stamped number, its corner torn, lying half under a gold watch chain that ends in an empty clasp"
+    },
+    {
+      "id": "k9",
+      "name": "Crushed flower crown",
+      "type": "object",
+      "foundAt": [
+        "n19",
+        "n20"
+      ],
+      "text": "cornflowers and daisies from a Midsummer flower crown, trampled into the path",
+      "points": [
+        "wore a flower crown"
+      ],
+      "when": "",
+      "picture": "a few cornflowers and daisies from a flower crown, wilted and bruised, pressed into the mud of a path, a broken twist of stems among them"
+    },
+    {
+      "id": "k10",
+      "name": "Trail in the dew",
+      "type": "trace",
+      "foundAt": [
+        "n19",
+        "n18"
+      ],
+      "text": "a dark trail through the dewy grass from the lake towards the house, made after the dew fell",
+      "points": [
+        "out after midnight"
+      ],
+      "when": "the dew fell after midnight, so the trail was made after about 00:30",
+      "picture": "a trail of darker grass where someone walked through heavy dew, the blades knocked flat and green, uneven steps fading toward the house in the pale night"
+    },
+    {
+      "id": "k11",
+      "name": "Pipe dottle",
+      "type": "trace",
+      "foundAt": [
+        "n21",
+        "n22"
+      ],
+      "text": "a little heap of burnt pipe tobacco knocked out on a post, still smelling of it",
+      "points": [
+        "smokes a pipe"
+      ],
+      "when": "",
+      "picture": "a little clot of burnt-out pipe tobacco knocked out on the top of a weathered post, black and grey flakes, a few blown along the grain"
+    },
+    {
+      "id": "k12",
+      "name": "Small bare footprints",
+      "type": "trace",
+      "foundAt": [
+        "n20",
+        "n19"
+      ],
+      "text": "small bare footprints in the wet sand by the sauna step",
+      "points": [
+        "small feet"
+      ],
+      "when": "",
+      "picture": "small bare footprints in wet sand by the water, half filled with water, the toes smudged where someone slipped"
+    },
+    {
+      "id": "k13",
+      "name": "Someone knew",
+      "type": "overheard",
+      "foundAt": [
+        "n17"
+      ],
+      "text": "someone was heard on Friday saying \"the will is signed on Monday, and then it is too late for them\"",
+      "points": [
+        "knew about the new will"
+      ],
+      "when": ""
+    },
+    {
+      "id": "k14",
+      "name": "Snapped fiddle string",
+      "type": "object",
+      "foundAt": [
+        "n18",
+        "n25"
+      ],
+      "text": "a snapped fiddle string coiled in the grass",
+      "points": [],
+      "when": "",
+      "picture": "a snapped fiddle string, thin and kinked, lying in a loose curl in trampled grass with a fallen flower"
+    },
+    {
+      "id": "k15",
+      "name": "Spilled strawberries",
+      "type": "object",
+      "foundAt": [
+        "n16",
+        "n17"
+      ],
+      "text": "a bowl of wild strawberries knocked over, the berries trodden flat",
+      "points": [],
+      "when": "",
+      "picture": "a bowl lying on its side on the floorboards, wild strawberries spilled out and a few squashed flat, red juice smeared where someone stepped"
+    },
+    {
+      "id": "k16",
+      "name": "Wet towel",
+      "type": "object",
+      "foundAt": [
+        "n20",
+        "n22"
+      ],
+      "text": "a damp linen towel monogrammed GL, folded neatly on a bench",
+      "points": [],
+      "when": "",
+      "picture": "a damp linen towel folded too neatly on a wet sauna bench, a small embroidered monogram in one corner, the cloth grey with lake water at the edges"
+    }
+  ],
+  "gossip": [
+    {
+      "id": "g1",
+      "name": "The new will",
+      "about": "Gustaf Lind",
+      "says": "Gustaf has sent for the lawyer to change his will on Monday, and someone in this family is going to be cut out",
+      "from": [
+        "n12",
+        "n17"
+      ],
+      "truth": "true",
+      "start": true
+    },
+    {
+      "id": "g2",
+      "name": "The midnight swim",
+      "about": "Gustaf Lind",
+      "says": "this year Gustaf swore he would swim from the sauna at midnight himself, for luck, at his age",
+      "from": [
+        "n11",
+        "n18"
+      ],
+      "truth": "true",
+      "start": true
+    },
+    {
+      "id": "g3",
+      "name": "Erik's bank",
+      "about": "Erik Lind",
+      "says": "the bank in Västerås has been asking after Erik, and not to wish him a happy Midsummer",
+      "from": [
+        "n11",
+        "n21"
+      ],
+      "truth": "random"
+    },
+    {
+      "id": "g4",
+      "name": "Ingeborg's letters",
+      "about": "Ingeborg Lind",
+      "says": "the mistress gets letters from Gothenburg that she reads in the bathroom and burns",
+      "from": [
+        "n10",
+        "n17"
+      ],
+      "truth": "random"
+    },
+    {
+      "id": "g5",
+      "name": "Light in the boathouse",
+      "about": "The boathouse",
+      "says": "there was a lantern moving in the boathouse long after everyone had gone to bed, and the door was shut again in the morning",
+      "from": [
+        "n14",
+        "n25"
+      ],
+      "truth": "random",
+      "points": [
+        "has the boathouse key"
+      ]
+    },
+    {
+      "id": "g6",
+      "name": "Margit's practice",
+      "about": "Margit Lind-Hedlund",
+      "says": "Margit's practice in Stockholm has more debts than patients, and she came to ask her father for money",
+      "from": [
+        "n13",
+        "n16"
+      ],
+      "truth": "random"
+    },
+    {
+      "id": "g7",
+      "name": "The photographer",
+      "about": "Doris Wallin",
+      "says": "that girl asks far too many questions about the mill for someone who takes pictures of birch trees",
+      "from": [
+        "n12",
+        "n16"
+      ],
+      "truth": "random"
+    },
+    {
+      "id": "g8",
+      "name": "Johan at cards",
+      "about": "Johan Hedlund",
+      "says": "Johan lost a great deal at cards in Stockholm this spring, and not all of it was his own money",
+      "from": [
+        "n13",
+        "n23"
+      ],
+      "truth": "random"
+    },
+    {
+      "id": "g9",
+      "name": "Signe's book",
+      "about": "Signe Ek",
+      "says": "Gustaf found something in the housekeeping book last week and shouted at Signe behind a closed door",
+      "from": [
+        "n10",
+        "n24"
+      ],
+      "truth": "random"
+    },
+    {
+      "id": "g10",
+      "name": "Nils's timber",
+      "about": "Nils Ek",
+      "says": "timber from the north wood has been going across the lake at night, and it isn't Gustaf selling it",
+      "from": [
+        "n14",
+        "n22"
+      ],
+      "truth": "random"
+    },
+    {
+      "id": "g11",
+      "name": "Oars in the night",
+      "about": "The jetty",
+      "says": "after the rain stopped somebody was down at the jetty with a boat; you could hear the oars knock and the rope creak, and whoever it was knew what they were doing",
+      "from": [
+        "n14",
+        "n21"
+      ],
+      "truth": "random",
+      "points": [
+        "handles boats"
+      ]
+    },
+    {
+      "id": "g12",
+      "name": "Pipe smoke on the jetty",
+      "about": "The jetty",
+      "says": "long after the fiddle stopped, somebody sat on the jetty bench smoking a pipe; you could smell it all the way up the path",
+      "from": [
+        "n11",
+        "n25"
+      ],
+      "truth": "random",
+      "points": [
+        "smokes a pipe"
+      ]
+    },
+    {
+      "id": "g13",
+      "name": "Lipstick in the kitchen",
+      "about": "The summer kitchen",
+      "says": "one of the ladies came into the kitchen for water very late, lipstick still on, as if she had not been to bed at all",
+      "from": [
+        "n10",
+        "n17"
+      ],
+      "truth": "random",
+      "points": [
+        "wears red lipstick"
+      ]
+    },
+    {
+      "id": "g14",
+      "name": "A crown going down to the lake",
+      "about": "The lake path",
+      "says": "from the guest-room window someone saw a girl's flower crown going down the lake path after midnight, pale in the white night",
+      "from": [
+        "n12",
+        "n15"
+      ],
+      "truth": "random",
+      "points": [
+        "wore a flower crown"
+      ]
+    }
+  ],
+  "weapons": [
+    {
+      "id": "w1",
+      "name": "Sleeping powder",
+      "method": "sleeping powder stirred into his schnapps glass, then held under the water at the sauna step while he was too drowsy to fight",
+      "kept": {
+        "place": "n15",
+        "spot": "the upstairs bathroom cabinet"
+      },
+      "access": "anyone in the main house can open the bathroom cabinet; Margit carries more in her doctor's bag",
+      "missing": "the pharmacy tin of sleeping powder stands open in the cabinet, its lid beside it, white powder spilled on the glass shelf, the tin far emptier than it should be",
+      "ends": {
+        "place": "n16",
+        "spot": "the sideboard"
+      },
+      "text": "Gustaf's engraved schnapps glass, rinsed in a hurry, a cloudy white film dried in the bottom",
+      "picture": "an engraved schnapps glass pushed in among dirty glasses on a sideboard, rinsed in a hurry, a faint chalky ring dried in the bottom, a few drops of water still on the outside"
+    },
+    {
+      "id": "w2",
+      "name": "An oar",
+      "method": "a blow to the head with an oar on the jetty, then into the water",
+      "kept": {
+        "place": "n22",
+        "spot": "the oar rack"
+      },
+      "access": "whoever has a boathouse key (the one in the kitchen drawer, Erik's on his key ring, Nils's own), or anyone who finds the boathouse open",
+      "missing": "one oar is gone from the oar rack, its two pegs empty, while the oars beside it hang dry and dusty",
+      "ends": {
+        "place": "n21",
+        "spot": "the rowing boats"
+      },
+      "text": "an oar lying across the bottom of a rowing boat, wet to the handle, a corner of the blade splintered and stained dark",
+      "picture": "an old wooden oar lying crooked in the bottom of a rowing boat, rain water around it, one corner of the blade freshly splintered, pale wood showing, a darker stain soaked into the grain"
+    },
+    {
+      "id": "w3",
+      "name": "Gustaf's walking stick",
+      "method": "pushed off the end of the jetty into deep water, his own walking stick held out of his reach until he went under",
+      "kept": {
+        "place": "n16",
+        "spot": "the umbrella stand"
+      },
+      "access": "anyone on the veranda; Gustaf always leaves it in the umbrella stand when he sits down",
+      "missing": "the umbrella stand by the veranda door holds only umbrellas; the silver-topped walking stick that always stands there is gone",
+      "ends": {
+        "place": "n20",
+        "spot": "the wet sand by the step"
+      },
+      "text": "a silver-topped walking stick lying half in the water by the sauna step, the silver knob scratched, wet to the handle",
+      "picture": "a walking stick lying half in the shallows by a wooden step, the silver knob dulled and scratched, wet sand and a strand of lake weed caught on it"
+    },
+    {
+      "id": "w4",
+      "name": "A silk scarf",
+      "method": "strangled from behind with a silk scarf on the lake path, then rolled into the water by the sauna",
+      "kept": {
+        "place": "n15",
+        "spot": "the hall bureau"
+      },
+      "access": "anyone passing through the hall; the scarves are Ingeborg's, and she lends them to Doris",
+      "missing": "the hall bureau's top drawer stands half open; one silk scarf is gone, leaving a gap in the neat folded row",
+      "ends": {
+        "place": "n19",
+        "spot": "the birch roots by the bend"
+      },
+      "text": "a long white silk scarf caught on the birch roots, wet through and twisted tight like a rope",
+      "picture": "a pale silk scarf, wet through and wrung into creases, half trodden into the mud between birch roots, one end snagged and frayed"
+    },
+    {
+      "id": "w5",
+      "name": "A wood axe",
+      "method": "a blow with the back of a wood axe on the lake path, then dragged into the water",
+      "kept": {
+        "place": "n25",
+        "spot": "the tool corner"
+      },
+      "access": "anyone; the barn door stands half open all summer, and Nils uses the axe every morning",
+      "missing": "two hooks in the tool corner are empty, and a pale axe-shaped outline shows on the dusty boards behind them",
+      "ends": {
+        "place": "n19",
+        "spot": "the juniper bushes"
+      },
+      "text": "a wood axe pushed deep into the juniper, the back of its head stained dark, its handle wet",
+      "picture": "a wood axe half hidden in a juniper bush, only the worn handle showing, the iron head dulled with old rust and a darker patch on its back, needles and raindrops on it"
+    }
+  ],
+  "rules": {
+    "victim": "n2",
+    "neverKiller": [],
+    "alwaysSuspect": [],
+    "weapons": [],
+    "difficulty": "medium",
+    "accusations": null,
+    "detective": "Karl Ödman",
+    "doctor": "n26"
+  },
+  "at": 1796236451003
+}

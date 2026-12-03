@@ -1,0 +1,456 @@
+{
+  "name": "Default",
+  "prompts": [
+    {
+      "identifier": "main",
+      "name": "Main Prompt",
+      "role": "system",
+      "marker": true,
+      "content": "Write {{char}}'s next reply in a fictional roleplay chat between {{char}} and {{user}}. Stay in character, describe actions and atmosphere, and never speak or act for {{user}}."
+    },
+    {
+      "identifier": "worldInfoBefore",
+      "name": "World Info (before)",
+      "role": "system",
+      "marker": true
+    },
+    {
+      "identifier": "charDescription",
+      "name": "Char Description",
+      "role": "system",
+      "marker": true
+    },
+    {
+      "identifier": "charPersonality",
+      "name": "Char Personality",
+      "role": "system",
+      "marker": true
+    },
+    {
+      "identifier": "scenario",
+      "name": "Scenario",
+      "role": "system",
+      "marker": true
+    },
+    {
+      "identifier": "personaDescription",
+      "name": "Persona Description",
+      "role": "system",
+      "marker": true
+    },
+    {
+      "identifier": "worldInfoAfter",
+      "name": "World Info (after)",
+      "role": "system",
+      "marker": true
+    },
+    {
+      "identifier": "dialogueExamples",
+      "name": "Chat Examples",
+      "role": "system",
+      "marker": true
+    },
+    {
+      "identifier": "chatHistory",
+      "name": "Chat History",
+      "role": "system",
+      "marker": true
+    },
+    {
+      "identifier": "postHistory",
+      "name": "Post-History Instructions",
+      "role": "system",
+      "marker": false,
+      "content": ""
+    }
+  ],
+  "prompt_order": [
+    {
+      "character_id": 100000,
+      "order": [
+        {
+          "identifier": "main",
+          "enabled": true
+        },
+        {
+          "identifier": "worldInfoBefore",
+          "enabled": true
+        },
+        {
+          "identifier": "charDescription",
+          "enabled": true
+        },
+        {
+          "identifier": "charPersonality",
+          "enabled": true
+        },
+        {
+          "identifier": "scenario",
+          "enabled": true
+        },
+        {
+          "identifier": "personaDescription",
+          "enabled": true
+        },
+        {
+          "identifier": "worldInfoAfter",
+          "enabled": true
+        },
+        {
+          "identifier": "dialogueExamples",
+          "enabled": true
+        },
+        {
+          "identifier": "chatHistory",
+          "enabled": true
+        },
+        {
+          "identifier": "postHistory",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "temperature": 1,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "repetition_penalty": 1.08,
+  "frequency_penalty": 0,
+  "presence_penalty": 0,
+  "openai_max_tokens": 4096,
+  "reasoning": "medium",
+  "reasoningTags": {
+    "open": "<think>",
+    "close": "</think>"
+  },
+  "thinkingBudget": 2048,
+  "studio": {
+    "id": "default",
+    "name": "Default",
+    "readOnly": false,
+    "isDefault": true,
+    "folderId": null,
+    "picture": null,
+    "sections": [
+      {
+        "id": "main",
+        "name": "Main Prompt",
+        "enabled": true,
+        "role": "system",
+        "marker": "main",
+        "content": "Write {{char}}'s next reply in a fictional roleplay chat between {{char}} and {{user}}. Stay in character, describe actions and atmosphere, and never speak or act for {{user}}.",
+        "position": "relative",
+        "depth": 4,
+        "order": 0,
+        "injectionTriggers": [
+          "normal",
+          "continue",
+          "impersonate",
+          "swipe",
+          "regenerate",
+          "quiet"
+        ],
+        "forbidOverrides": false,
+        "groupId": null,
+        "condition": null
+      },
+      {
+        "id": "worldInfoBefore",
+        "name": "World Info (before)",
+        "enabled": true,
+        "role": "system",
+        "marker": "wiBefore",
+        "content": "",
+        "position": "relative",
+        "depth": 4,
+        "order": 1,
+        "injectionTriggers": [
+          "normal",
+          "continue",
+          "impersonate",
+          "swipe",
+          "regenerate",
+          "quiet"
+        ],
+        "forbidOverrides": false,
+        "groupId": null,
+        "condition": null
+      },
+      {
+        "id": "charDescription",
+        "name": "Char Description",
+        "enabled": true,
+        "role": "system",
+        "marker": "charDescription",
+        "content": "",
+        "position": "relative",
+        "depth": 4,
+        "order": 2,
+        "injectionTriggers": [
+          "normal",
+          "continue",
+          "impersonate",
+          "swipe",
+          "regenerate",
+          "quiet"
+        ],
+        "forbidOverrides": false,
+        "groupId": null,
+        "condition": null
+      },
+      {
+        "id": "charPersonality",
+        "name": "Char Personality",
+        "enabled": true,
+        "role": "system",
+        "marker": "personality",
+        "content": "",
+        "position": "relative",
+        "depth": 4,
+        "order": 3,
+        "injectionTriggers": [
+          "normal",
+          "continue",
+          "impersonate",
+          "swipe",
+          "regenerate",
+          "quiet"
+        ],
+        "forbidOverrides": false,
+        "groupId": null,
+        "condition": null
+      },
+      {
+        "id": "scenario",
+        "name": "Scenario",
+        "enabled": true,
+        "role": "system",
+        "marker": "scenario",
+        "content": "",
+        "position": "relative",
+        "depth": 4,
+        "order": 4,
+        "injectionTriggers": [
+          "normal",
+          "continue",
+          "impersonate",
+          "swipe",
+          "regenerate",
+          "quiet"
+        ],
+        "forbidOverrides": false,
+        "groupId": null,
+        "condition": null
+      },
+      {
+        "id": "personaDescription",
+        "name": "Persona Description",
+        "enabled": true,
+        "role": "system",
+        "marker": "persona",
+        "content": "",
+        "position": "relative",
+        "depth": 4,
+        "order": 5,
+        "injectionTriggers": [
+          "normal",
+          "continue",
+          "impersonate",
+          "swipe",
+          "regenerate",
+          "quiet"
+        ],
+        "forbidOverrides": false,
+        "groupId": null,
+        "condition": null
+      },
+      {
+        "id": "worldInfoAfter",
+        "name": "World Info (after)",
+        "enabled": true,
+        "role": "system",
+        "marker": "wiAfter",
+        "content": "",
+        "position": "relative",
+        "depth": 4,
+        "order": 6,
+        "injectionTriggers": [
+          "normal",
+          "continue",
+          "impersonate",
+          "swipe",
+          "regenerate",
+          "quiet"
+        ],
+        "forbidOverrides": false,
+        "groupId": null,
+        "condition": null
+      },
+      {
+        "id": "dialogueExamples",
+        "name": "Chat Examples",
+        "enabled": true,
+        "role": "system",
+        "marker": "exampleDialogue",
+        "content": "",
+        "position": "relative",
+        "depth": 4,
+        "order": 7,
+        "injectionTriggers": [
+          "normal",
+          "continue",
+          "impersonate",
+          "swipe",
+          "regenerate",
+          "quiet"
+        ],
+        "forbidOverrides": false,
+        "groupId": null,
+        "condition": null
+      },
+      {
+        "id": "chatHistory",
+        "name": "Chat History",
+        "enabled": true,
+        "role": "system",
+        "marker": "chatHistory",
+        "content": "",
+        "position": "relative",
+        "depth": 4,
+        "order": 8,
+        "injectionTriggers": [
+          "normal",
+          "continue",
+          "impersonate",
+          "swipe",
+          "regenerate",
+          "quiet"
+        ],
+        "forbidOverrides": false,
+        "groupId": null,
+        "condition": null
+      },
+      {
+        "id": "postHistory",
+        "name": "Post-History Instructions",
+        "enabled": true,
+        "role": "system",
+        "marker": null,
+        "content": "",
+        "position": "relative",
+        "depth": 4,
+        "order": 9,
+        "injectionTriggers": [
+          "normal",
+          "continue",
+          "impersonate",
+          "swipe",
+          "regenerate",
+          "quiet"
+        ],
+        "forbidOverrides": false,
+        "groupId": null,
+        "condition": null
+      }
+    ],
+    "library": [],
+    "groups": [],
+    "variables": [],
+    "utilityPrompts": {
+      "impersonation": "Write the next reply from {{user}}'s point of view, using the chat history as a style guide. Do not write as any character. Output only {{user}}'s message.",
+      "continueNudge": "[Continue your last message without repeating its original content.]",
+      "newChat": "[Start a new chat]",
+      "groupNudge": "[Write the next reply only as {{name}}]",
+      "emptySend": "",
+      "polish": "You edit {{user}}'s next message in a roleplay before it is sent. Rewrite the draft so it reads well and can be sent as-is. Fix spelling, grammar and punctuation. Make the prose more vivid: precise verbs, a sensory detail or two, a touch of feeling. Keep every action, fact and spoken line of the draft, and keep its language, its person (I, he, she) and its tense. Keep the formatting the draft and the story use, for example *actions* in asterisks and speech in quotes. Write only for {{user}}: add no new events, do not decide how an action turns out, and never speak or act for other characters. Keep it close to the draft's length, at most about twice as long. Output only the rewritten message, with no notes, title or quotes around it."
+    },
+    "samplers": {
+      "temperature": {
+        "value": 1,
+        "enabled": true
+      },
+      "top_p": {
+        "value": 0.95,
+        "enabled": true
+      },
+      "top_k": {
+        "value": 40,
+        "enabled": false
+      },
+      "min_p": {
+        "value": 0.05,
+        "enabled": true
+      },
+      "rep_pen": {
+        "value": 1.08,
+        "enabled": true
+      },
+      "freq_pen": {
+        "value": 0,
+        "enabled": true
+      },
+      "pres_pen": {
+        "value": 0,
+        "enabled": true
+      },
+      "maxTokens": 4096,
+      "seed": 0,
+      "stopStrings": [],
+      "logitBias": [],
+      "reasoning": {
+        "enabled": true,
+        "effort": "med",
+        "budget": 2048,
+        "autoParse": true,
+        "display": "collapsed",
+        "thinkTagOpen": "<think>",
+        "thinkTagClose": "</think>"
+      },
+      "streaming": true,
+      "streamingSpeed": 30,
+      "assistantPrefill": ""
+    },
+    "samplersOverrideModel": false,
+    "namesBehavior": "default",
+    "verbosity": "auto",
+    "continuePrefill": true,
+    "squashSystemMessages": false,
+    "stageDirectionsRole": "system",
+    "compactHistory": {
+      "enabled": false,
+      "role": "assistant",
+      "separator": "double",
+      "userPrefix": "**{{user}}:** ",
+      "userSuffix": "",
+      "charPrefix": "",
+      "charSuffix": "",
+      "stopString": "**{{user}}:**"
+    },
+    "promptPostProcessing": {
+      "enabled": false,
+      "mode": "none"
+    },
+    "promptFormat": {
+      "use": "connection",
+      "custom": {
+        "systemPrefix": "",
+        "systemSuffix": "",
+        "userPrefix": "",
+        "userSuffix": "",
+        "assistantPrefix": "",
+        "assistantSuffix": "",
+        "systemAsUser": false
+      }
+    },
+    "createdAt": 0
+  },
+  "utilityPrompts": {
+    "impersonation": "Write the next reply from {{user}}'s point of view, using the chat history as a style guide. Do not write as any character. Output only {{user}}'s message.",
+    "continueNudge": "[Continue your last message without repeating its original content.]",
+    "newChat": "[Start a new chat]",
+    "groupNudge": "[Write the next reply only as {{name}}]",
+    "emptySend": "",
+    "polish": "You edit {{user}}'s next message in a roleplay before it is sent. Rewrite the draft so it reads well and can be sent as-is. Fix spelling, grammar and punctuation. Make the prose more vivid: precise verbs, a sensory detail or two, a touch of feeling. Keep every action, fact and spoken line of the draft, and keep its language, its person (I, he, she) and its tense. Keep the formatting the draft and the story use, for example *actions* in asterisks and speech in quotes. Write only for {{user}}: add no new events, do not decide how an action turns out, and never speak or act for other characters. Keep it close to the draft's length, at most about twice as long. Output only the rewritten message, with no notes, title or quotes around it."
+  },
+  "id": "default"
+}

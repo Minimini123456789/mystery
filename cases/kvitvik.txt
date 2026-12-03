@@ -1,0 +1,451 @@
+[WORLD: Kvitvik]
+Setting: a small fishing town at the end of a Norwegian fjord, present day, January
+Tone: quiet, cold, polite on the surface; everyone knows everyone's business
+Why nobody leaves: an avalanche closed the only road, and the storm has stopped the ferry
+Common knowledge: Halvard Nygaard runs the grocery in the market hall and lends money to half the town; the church roof fund is short; the fish stall had a bad winter
+The day: a Thursday. 05:00 Jonas and Tor plough the roads and the schoolyard; 07:00 Ingrid and Lars open the fish stall; 08:00 Halvard opens the grocery, Kari at the counter from 09:00; 08:30 school starts, Sigrid teaching; about 10:00 the sun barely clears the mountains and is gone again by 13:00; 15:00 the fish stall closes; 16:00 Sjøbua opens; 18:00 the grocery closes, Kari helps Halvard lock the front, and Halvard stays on alone doing the accounts in the back room; 19:00 to about 21:30 the knitting circle at Marit's; 20:00 the storm comes in off the fjord and the snow starts; the ferry and the road stay closed; about 01:00 the snow stops and Sjøbua closes
+Weather and light: polar night: about three hours of grey daylight around noon, dark by 15:00; minus 12 and falling; a hard wind off the fjord from 20:00 and heavy snow from 20:00 until about 01:00, then still and starry, minus 18 by morning; the square and the quay lit by a few orange street lamps; fresh snow over everything by morning, so tracks made after 01:00 show clearly
+
+[RULES]
+Victim: Halvard Nygaard
+Difficulty: medium
+Detective: Cormac Thursby
+Doctor: Anne Lie
+
+[NPC: Halvard Nygaard]
+--- public ---
+Role: runs the grocery in the market hall; lends money on the side
+Look: 60, broad, red-faced, always in a grey wool cap
+Personality: friendly in the shop, hard as stone when you owe him
+Relationships: Sigrid Nygaard - wife of 30 years; Liv - their daughter, lives in Bergen; Bjørn Aasen and Eirik Lunde - owe him money
+Routine: opens the shop at 8, closes at 18, does the accounts in the back room until late
+Schedule: 08:00-18:00 the grocery; 18:00 locks the front door with Kari; from 18:00 the accounts in the back room, alone
+Sleeps: the study in the Nygaard house, alone, since the autumn
+Belongings: a grey wool cap; a steel coffee thermos he fills at home every morning and keeps by his counter; a small black debt book he never lets out of his sight; the market hall keys on a ring
+--- private ---
+Marks: none (fixed victim)
+Weak point: keeps a debt book with half the town in it, and is not above using it
+
+[NPC: Sigrid Nygaard]
+--- public ---
+Role: Halvard's wife; teaches at Kvitvik school
+Look: neat grey bob, reading glasses on a chain, always knitting
+Personality: calm, precise, a teacher's patience that runs out quietly
+Relationships: Halvard Nygaard - husband; Liv - daughter in Bergen; Marit Vik - knitting circle
+Routine: school by day, knitting circle at Marit's on Thursdays, home in the evening
+Schedule: 08:30-15:00 teaching at the school; 15:00-18:00 marking at home; 19:00-21:30 the knitting circle at Marit's; 21:30 walks home
+Sleeps: her own room in the Nygaard house, alone; Halvard sleeps in the study
+Belongings: a knitting bag with a half-finished red sweater; reading glasses on a chain; a spare key to the market hall on her house keys; sleeping pills on prescription in the bathroom cabinet at home
+--- private ---
+Marks: left-handed, has a key to the market hall, knits with red wool, has sleeping pills
+Weak point: has been seeing Bjørn Aasen behind Halvard's back
+Tells: knits faster and drops stitches
+
+[NPC: Bjørn Aasen]
+--- public ---
+Role: owns Sjøbua, the town's only bar
+Look: 50s, beard, fisherman's sweater, smells of woodsmoke
+Personality: jovial host, sulks when the till is empty
+Relationships: Halvard Nygaard - borrowed money from him; Tor Solberg - snowmobile friend
+Routine: at Sjøbua from 16 until closing at 01; rides his snowmobile on the fjord path at night
+Schedule: the day at home and on errands; 16:00-01:00 behind the bar at Sjøbua; 01:00 closes the bar
+Sleeps: Aasen house above the bar, alone; Olav rents the spare room across the landing
+Belongings: a round tin of snus; a heavy ring of bar keys; a snowmobile with a dented front; a bar towel over his shoulder
+--- private ---
+Marks: uses snus, drives a snowmobile, owes Halvard money, out after midnight
+Weak point: the bar is going under, and he is seeing Sigrid Nygaard
+Tells: wipes the counter that is already clean
+
+[NPC: Eirik Lunde]
+--- public ---
+Role: the parish priest
+Look: thin, small and neat, dark coat, collar always straight
+Personality: gentle, well-spoken, avoids conflict
+Relationships: Halvard Nygaard - lent money to the church; Marit Vik - church organist
+Routine: church in the mornings, home visits in the afternoon, writes sermons at the parsonage at night
+Schedule: 08:00-12:00 at the church; 14:00-17:00 home visits; 18:00 supper at the parsonage; from 19:00 writing his sermon
+Sleeps: the parsonage, alone
+Belongings: a fountain pen; a pocket Bible; the church keys, the side door's among them; small neat overshoes
+--- private ---
+Marks: left-handed, small feet, owes Halvard money, has a church key
+Weak point: borrowed from Halvard to hide a hole in the church roof fund that he caused himself
+Tells: quotes scripture and looks at his hands
+
+[NPC: Ingrid Haugen]
+--- public ---
+Role: runs the fish stall in the market hall
+Look: 40s, small and wiry, rubber boots, fish-scale hands
+Personality: blunt, funny, quick-tempered
+Relationships: Halvard Nygaard - shares the market hall with him, constant quarrels over rent; Tor Solberg - cousin; Lars Brekke - works the stall for her
+Routine: at the stall from 7 to 15; walks the quay late when she can't sleep
+Schedule: 07:00-15:00 the fish stall; 15:00-19:00 at home; 19:00-22:00 at Sjøbua; 22:00 home
+Sleeps: Haugen house, alone
+Belongings: rubber boots, size 37; a filleting knife; a tin of snus; her own key to the market hall's back door
+--- private ---
+Marks: uses snus, has a key to the market hall, small feet, out after midnight
+Weak point: sells fish bought off the books from a foreign trawler
+Tells: swears and changes the subject to the weather
+
+[NPC: Tor Solberg]
+--- public ---
+Role: mechanic and the town's snowplough driver
+Look: 30s, huge, oil-stained overalls, cap backwards
+Personality: quiet, loyal, slow to speak
+Relationships: Ingrid Haugen - cousin; Bjørn Aasen - snowmobile friend; Halvard Nygaard - looks after the market hall boiler; Jonas Berg - ploughs with him
+Routine: ploughing from 5 in the morning; in his workshop by day; out on the snowmobile some nights
+Schedule: 05:00-08:00 ploughing with Jonas; 08:00-17:00 in his workshop; 18:00-21:00 at Sjøbua; 21:00 home to the workshop
+Sleeps: the flat above his workshop, alone
+Belongings: a tin of snus; a key to the market hall's boiler room and back door; his tools, which he lends to anyone; a snowmobile
+--- private ---
+Marks: uses snus, has a key to the market hall, drives a snowmobile, out after midnight
+Weak point: drove drunk last winter and hit Halvard's car; Halvard knows and has kept quiet, for a price
+Tells: goes silent and rubs the back of his neck
+
+[NPC: Marit Vik]
+--- public ---
+Role: retired district nurse; church organist
+Look: 70, tall, red knitted shawl, sharp eyes
+Personality: warm, nosy, knows everything about everyone
+Relationships: Sigrid Nygaard - knitting circle; Eirik Lunde - plays organ in his church
+Routine: church on Sundays and for practice on Wednesday nights; hosts the knitting circle on Thursdays
+Schedule: the day at home; 19:00-21:30 hosts the knitting circle; 21:30 washes up, then to bed
+Sleeps: Vik house, alone
+Belongings: a red knitted shawl; her old nursing bag, full of medicines; a key to the church for organ practice; a coffee pot that is never empty
+--- private ---
+Marks: left-handed, knits with red wool, has sleeping pills, has a church key
+Weak point: still takes medicines from her old nursing bag and gives them to neighbours who ask
+Tells: becomes extra cheerful and offers coffee
+
+[LOCATION: Nygaard house]
+Description: yellow house by the square; tidy kitchen, Halvard's study full of ledgers, Sigrid's knitting chair by the window
+Who goes there: Halvard and Sigrid (home); Marit (visits); Maren (cleans on Tuesdays and Fridays)
+Connected to: The market hall, Kvitvik school
+Searchable: Halvard's study desk, the kitchen bin, the bathroom cabinet, the hallway coat rack
+Things here: in Halvard's study, old ledgers, a desk lamp, a calculator and a tray of bills; in the kitchen bin, coffee grounds, potato peel and a milk carton; in the bathroom cabinet, toothpaste, plasters, Sigrid's prescription sleeping pills and Halvard's blood-pressure tablets; on the hallway coat rack, coats, scarves and Sigrid's knitting bag
+
+[LOCATION: Aasen house]
+Description: small red house above the bar, snowmobile parked by the door
+Who goes there: Bjørn (home); Olav (rents the spare room)
+Connected to: Sjøbua
+Searchable: the shed, the kitchen table, the coat pockets by the door
+Things here: in the shed, a jerrycan of fuel, a snow shovel and snowmobile parts; on the kitchen table, unpaid bills and a cold cup of coffee; in the coat pockets by the door, gloves, a snus tin and receipts from the bar
+
+[LOCATION: The parsonage]
+Description: old white wooden house beside the church, books everywhere
+Who goes there: Eirik (home); Marit (church business); Agnes (brings flowers)
+Connected to: Kvitvik church
+Searchable: Eirik's writing desk, the hall cupboard, the boot rack
+Things here: on Eirik's writing desk, sermon drafts, the parish accounts and a fountain pen; in the hall cupboard, coats, an umbrella and the spare church candles; on the boot rack, Eirik's small overshoes and a pair of old ski boots
+
+[LOCATION: Haugen house]
+Description: blue house on the quay, nets drying in the porch
+Who goes there: Ingrid (home); Tor (family visits)
+Connected to: The market hall, The quay
+Searchable: the porch, the freezer, the kitchen drawer
+Things here: in the porch, nets hung to dry, oilskins, rubber boots and fish boxes; in the freezer, cod and saithe in unmarked bags; in the kitchen drawer, knives, string, a torch and old receipts
+
+[LOCATION: Solberg house]
+Description: workshop with a flat above, plough truck in the yard
+Who goes there: Tor (home and work); Bjørn (snowmobile repairs); Jonas (helps with the plough)
+Connected to: Kvitvik school, the main road
+Searchable: the workshop bench, the snowmobile trailer, the key board by the door
+Things here: on the workshop bench, a vice, oily rags, a radio and a pegboard of tools with each tool's outline painted behind it; the workshop door is never locked; on the snowmobile trailer, a tarp and tie-down straps; on the key board by the door, keys to the plough, the snowmobile and the market hall boiler room
+
+[LOCATION: Vik house]
+Description: cosy cottage on the hill, smells of coffee, yarn baskets in every corner
+Who goes there: Marit (home); Sigrid (knitting circle, Thursdays); Agnes (knitting circle)
+Connected to: Kvitvik church
+Searchable: the yarn baskets, the old nursing bag, the sideboard
+Things here: in the yarn baskets, wool in every colour, much of it red, and half-done mittens; in the old nursing bag, bandages, a blood-pressure cuff, old medicine boxes and strips of pills held together with elastic bands; on the sideboard, photographs, coffee cups and a church hymn book
+
+[LOCATION: Sjøbua]
+Description: the only bar; low ceiling, fishing photos, a wood stove, open until 01
+Who goes there: Bjørn (always); Tor, Ingrid and Halvard (evenings); Olav and Per (most evenings)
+Connected to: Aasen house, The quay, The market hall
+Searchable: behind the bar, the back door step, the coat hooks, the toilet window sill, the wood stove
+Things here: behind the bar, bottles, glasses, the till and a bucket of ice; on the back door step, a crate of empties and trampled snow; on the coat hooks, the regulars' jackets and hats; on the toilet window sill, a dead fly and a box of matches; by the wood stove, a basket of birch logs and the fire irons on their hooks
+
+[LOCATION: Kvitvik church]
+Description: white wooden church on a rise above the fjord, graveyard under deep snow
+Who goes there: Eirik (mornings); Marit (Sunday service, Wednesday organ practice); Agnes (altar flowers)
+Connected to: The parsonage, Vik house
+Searchable: the side door, the sacristy, the organ loft, the path through the graveyard
+Things here: by the side door, a doormat and a snow brush; in the sacristy, robes, the collection box, candle stubs and a shelf of church brass; in the organ loft, hymn books and Marit's music; along the path through the graveyard, gravestones capped with snow and a few frozen wreaths
+
+[LOCATION: Kvitvik school]
+Description: small school with one long corridor, schoolyard used as a shortcut to the square
+Who goes there: Sigrid (weekdays); Tor and Jonas (plough the yard every morning)
+Connected to: Nygaard house, Solberg house
+Searchable: Sigrid's classroom desk, the staff room, the schoolyard
+Things here: on Sigrid's classroom desk, exercise books, red pens and a knitting bag; in the staff room, a coffee machine and a noticeboard; in the schoolyard, ploughed banks of snow and a buried football goal
+
+[LOCATION: The market hall]
+Description: old timber hall on the square; Halvard's grocery at one end, Ingrid's fish stall at the other, a back storeroom and a boiler room
+Who goes there: Halvard, Kari, Ingrid and Lars (daytime); Tor (boiler checks); Maren (cleans early mornings)
+Connected to: Nygaard house, Haugen house, Sjøbua, The quay
+Searchable: Halvard's counter, the back storeroom, the back door, the snow behind the hall, the fish stall, the boiler room, the front door
+Things here: at Halvard's counter, the till, a bread rack, a newspaper and a calendar; in the back storeroom, sacks of flour, crates of tins and Halvard's desk with the accounts; at the back door, a heavy lock that locks from outside with a key; in the snow behind the hall, the bins and a stack of pallets; at the fish stall, ice trays, scales and a hose; in the boiler room, the old oil boiler, a gauge and a broom; at the front door, a doormat, a notice board and the opening hours
+
+[LOCATION: The quay]
+Description: the old stone quay below the square, a boat ramp into the black fjord water, the ferry berth empty; a few orange lamps and fish crates stacked under snow
+Who goes there: Ingrid (late walks); Olav (every morning, to look at the sea); Per (his boat); Lars (fetches the catch)
+Connected to: Haugen house, Sjøbua, The market hall
+Searchable: the bollards, the edge of the quay, the boat ramp, the fish crates
+Things here: iron bollards with frozen ropes; the quay edge with a drop of two metres to the water and a rusty ladder; the boat ramp slick with ice; stacked fish crates under snow; Per's small boat pulled up on the ramp
+
+[NPC: Lars Brekke]
+Role: works the fish stall in the market hall for Ingrid
+Look: early 20s, rubber boots, chapped red hands
+Personality: shy, talks to the fish more than to people
+Relationships: Ingrid Haugen - his boss; Per Moen - brings him the catch; Kari Nilsen - works the counter across from him
+Routine: at the stall from 07:00 until it closes at 15:00, home early in the evening
+Belongings: a fish knife; a woolly hat
+
+[NPC: Agnes Lindgren]
+Role: widow who does the church altar flowers every week
+Look: 70s, black coat, a basket on her arm
+Personality: devout, curious, repeats everything she hears
+Relationships: Eirik Lunde - helps him at the church; Marit Vik - knitting circle
+Routine: at the church most mornings; knitting circle at Marit's on Thursdays; her kitchen window looks out on the church path
+Sees: from her kitchen window on the church path, Kvitvik church and the parsonage, 21:45-00:30
+Belongings: a basket with dried flowers and a thermos
+
+[NPC: Maren Strand]
+Role: cleans the market hall and several houses in town
+Look: 40s, headscarf, quick hands
+Personality: discreet to your face, chatty in the next house
+Relationships: Halvard and Sigrid Nygaard - cleans for them; Ingrid Haugen - old schoolfriend
+Routine: the market hall from 06:00 to 07:00 every morning, the Nygaard house on Tuesdays and Fridays
+Belongings: a bucket and mops; a key to the market hall's front door, which she leaves with Kari
+
+[NPC: Kari Nilsen]
+Role: works the grocery counter in the market hall for Halvard
+Look: 30s, blonde plait, an old shop coat
+Personality: brisk, loyal, badly shaken
+Relationships: Halvard Nygaard - her employer; Lars Brekke - works the stall across from her
+Routine: at the counter from 09:00 until closing at 18:00; helps Halvard lock the front, then goes home
+Belongings: a shop coat with a pencil in the pocket
+
+[NPC: Olav Rønning]
+Role: the ferryman, stuck in Kvitvik since the storm stopped the ferry
+Look: 60s, oilskin coat, a pipe
+Personality: grumbles about the weather, drinks to pass the time
+Relationships: Bjørn Aasen - rents a room above Sjøbua
+Routine: walks to the quay every morning to look at the sea; at Sjøbua most evenings until closing
+Sees: from his room above Sjøbua, Sjøbua and the quay, 01:00-03:00
+Belongings: a pipe and tobacco; an oilskin coat
+
+[NPC: Ruth Eide]
+Role: retired midwife who delivered half the town
+Look: 80s, sharp eyes, a wool shawl
+Personality: kind, nosy, sleeps little
+Relationships: Sigrid Nygaard - delivered her daughter; Marit Vik - old colleague
+Routine: in her chair at the window over the square, day and night
+Sees: from her window over the square, the market hall, Kvitvik school and the Nygaard house, 21:00-04:00
+Belongings: a wool shawl; a pair of old binoculars on the windowsill
+
+[NPC: Per Moen]
+Role: fisherman and Sjøbua regular
+Look: 50s, weathered, missing a finger
+Personality: loud, friendly, never sure what time it is
+Relationships: Bjørn Aasen - drinks at his bar; Lars Brekke - sells him the catch
+Routine: at sea at dawn when the weather allows, Sjøbua in the evenings
+Belongings: a small boat on the quay's boat ramp
+
+[NPC: Jonas Berg]
+Role: drives the council snowplough
+Look: 30s, hi-vis jacket, earmuffs
+Personality: cheerful, up before everyone
+Relationships: Tor Solberg - helps him fix the plough
+Routine: out on the roads from 05:00 after snow, past every house in town; in bed by 21:00
+Belongings: a hi-vis jacket; a thermos of coffee in the plough cab
+
+[NPC: Anne Lie]
+Role: the town's doctor, who runs the small health centre by the school
+Look: 50s, short grey hair, a red down jacket over her scrubs, reading glasses on her head
+Personality: brisk, dry, careful; never guesses out loud
+Relationships: Marit Vik - took over her patients; Sigrid Nygaard - their children were at school together
+Routine: at the health centre from 08:00 to 16:00, on call at night; at home on the hill in the evenings
+Belongings: a doctor's bag; a phone she always answers; the keys to the health centre
+
+[WEAPON: Sleeping pills]
+Method: sleeping pills crushed into the coffee in his thermos, and then left to freeze in the snow behind the market hall
+Kept at: Vik house, the old nursing bag
+Who can get it: anyone who visits Marit, the knitting circle on Thursdays among them, or anyone Marit gives pills to when they ask; Sigrid has her own on prescription in the bathroom cabinet at home
+Missing sign: the old nursing bag stands unbuckled; one bundle of pill strips has its elastic band lying loose beside it, and a strip of sleeping pills is gone from it
+Ends up: The market hall, Halvard's counter
+Description: Halvard's steel coffee thermos with its cup screwed back on, a gritty white sediment in the last of the cold coffee
+Picture: a dented steel coffee thermos on a cluttered shop counter, its cup unscrewed beside it, cold coffee in the cup with a gritty pale sediment settled at the bottom
+
+[WEAPON: A heavy spanner]
+Method: a blow to the back of the head with a heavy adjustable spanner, at the back door of the market hall
+Kept at: Solberg house, the workshop bench
+Who can get it: Tor, and anyone who walks into the workshop, which is never locked; Bjørn and Jonas use the tools often
+Missing sign: on the pegboard above the workshop bench, the painted outline of the big adjustable spanner is empty; every other tool hangs in its place
+Ends up: The market hall, the snow behind the hall
+Description: a heavy adjustable spanner half buried in the snow behind the bins, frost on the jaws and a dark smear on the handle
+Picture: an old adjustable spanner half sunk in snow behind some bins, only the handle showing, oily and scuffed, frost on the metal and a darker smear near the jaws
+
+[WEAPON: A boat hook]
+Method: pushed off the quay into the black fjord, and held off with a boat hook when he grabbed for the ladder
+Kept at: Haugen house, the porch
+Who can get it: anyone passing on the quay; Ingrid's porch is open, and the boat hook leans in the corner among the nets
+Missing sign: the boat hook that always leans in the corner of the porch among the nets is gone; a clean line in the frost shows where it stood
+Ends up: The quay, the boat ramp
+Description: a long wooden boat hook lying in the frozen slush at the foot of the boat ramp, its iron hook bent
+Picture: a wooden boat hook lying across an icy stone ramp, half frozen into grey slush, the iron hook bent out of true, seaweed on the shaft
+
+[WEAPON: A brass candlestick]
+Method: a blow from a heavy brass candlestick in the back storeroom of the market hall
+Kept at: Kvitvik church, the sacristy
+Who can get it: Eirik, Marit and Agnes, anyone with a church key, or anyone who finds the side door open
+Missing sign: of the pair of heavy brass candlesticks on the sacristy shelf only one is left; a clean ring in the dust shows where its twin stood
+Ends up: The market hall, the back storeroom
+Description: a heavy brass candlestick pushed behind the flour sacks, its base dented and dark
+Picture: an old brass candlestick tipped behind flour sacks, tarnished, a dent in its square base and a darker mark, a drift of spilled flour over it
+
+[WEAPON: An iron poker]
+Method: a blow with an iron fire poker on the dark quay on his way past Sjøbua
+Kept at: Sjøbua, the wood stove
+Who can get it: anyone in the bar; Bjørn and the regulars use it all evening
+Missing sign: the iron poker is gone from its hook by the wood stove; the shovel and tongs still hang beside the empty hook
+Ends up: The quay, the fish crates
+Description: an iron fire poker pushed between the frozen fish crates, its end bent, dark frost along it
+Picture: a fire poker pushed in between stacked fish crates under snow, its end bent, soot and frost along the iron
+
+[CLUE: Smudged note]
+Type: document
+Found at: The market hall, Nygaard house
+Description: a short unsigned note, "We need to talk tonight", the ink smeared along its left side
+Can point to: left-handed
+Picture: a scrap of lined paper folded twice, one hurried line of handwriting, the ink smudged into a grey blur along the left side where a hand dragged through it
+
+[CLUE: Snus pouch]
+Type: trace
+Found at: The market hall, Kvitvik church
+Description: a used snus pouch, still damp, pressed into the snow
+Can point to: uses snus
+Picture: a used snus pouch, tiny and soggy, brown-stained, half sunk in trodden snow by a doorstep
+
+[CLUE: Unforced back door]
+Type: trace
+Found at: The market hall
+Description: the market hall's back door is locked again from outside; the lock and the frame are clean, with no scratch or splinter
+Can point to: has a key to the market hall
+Picture: an old iron lock on a weathered back door, its keyhole and plate unmarked, a clean ridge in the snow on the sill where the door was opened and shut
+
+[CLUE: Snowmobile tracks]
+Type: trace
+Found at: The market hall, Kvitvik school
+Description: fresh snowmobile tracks crossing the snow from the fjord path, made after the last snowfall
+Can point to: drives a snowmobile
+When: made after the snow stopped, so after about 01:00
+Picture: a snowmobile track across fresh snow, the ridged pattern crisp at the edges, crossing older ploughed ruts under the orange light of a street lamp
+
+[CLUE: Small boot print]
+Type: trace
+Found at: The market hall, Kvitvik church
+Description: a small boot print, about size 37, frozen into the slush
+Can point to: small feet
+Picture: a small boot print frozen into grey slush, the heel deep and the tread blurred, among older, larger prints
+
+[CLUE: Red wool]
+Type: object
+Found at: The market hall, Sjøbua
+Description: a tuft of red knitting wool caught on a nail by a door
+Can point to: knits with red wool
+Picture: a few red wool fibres snagged on a rusty nail in a door frame, pulled loose from a knitted garment, frost on the wood
+
+[CLUE: Empty blister pack]
+Type: object
+Found at: Nygaard house, Sjøbua
+Description: an empty blister pack of prescription sleeping pills, label torn off
+Can point to: has sleeping pills
+Picture: an empty foil blister pack, crumpled and bent, every bubble pushed through, a ragged edge where a label was torn off
+
+[CLUE: Torn debt book]
+Type: document
+Found at: Nygaard house, The market hall
+Description: Halvard's debt book; one page has been cut out with a knife
+Can point to: owes Halvard money
+Picture: a small worn notebook lying open, columns of names and figures in pencil, a page cut out close to the spine leaving a thin ragged stub
+
+[CLUE: Figure on the square]
+Type: overheard
+Found at: Sjøbua
+Description: a regular saw someone cross the square well after midnight, too far away to see who
+Can point to: out after midnight
+
+[CLUE: Unlocked side door]
+Type: overheard
+Found at: Kvitvik church
+Description: the church's side door, always locked at night, was found open the next morning
+Can point to: has a church key
+
+[GOSSIP: Sjøbua shut early]
+About: Bjørn Aasen
+Says: Sjøbua was dark before ten that night - Olav went down for his last dram and found the door locked.
+Heard from: Olav Rønning, Per Moen, Sjøbua
+Truth: random
+
+[GOSSIP: A snowmobile after midnight]
+About: Kvitvik
+Says: Somebody's snowmobile went through town twice after midnight, once toward the market hall and once back.
+Heard from: Ruth Eide, Jonas Berg, The quay
+Can point to: drives a snowmobile
+
+[GOSSIP: Separate rooms]
+About: Sigrid Nygaard
+Says: Halvard and Sigrid had been sleeping in separate rooms since the autumn.
+Heard from: Maren Strand, The market hall
+Truth: true
+
+[GOSSIP: Halvard's little book]
+About: Halvard Nygaard
+Says: Halvard lent money to half the town and wrote every krone down in a little book.
+Heard from: Kari Nilsen, The market hall
+Truth: true
+Start: yes
+
+[GOSSIP: The roof fund]
+About: Eirik Lunde
+Says: The church roof fund is short, and the pastor has been counting the collection twice.
+Heard from: Agnes Lindgren, Kvitvik church
+Truth: random
+Start: yes
+
+[GOSSIP: Marit's nursing bag]
+About: Marit Vik
+Says: Marit hands out pills from her old nursing bag to anyone who asks.
+Heard from: Agnes Lindgren, Maren Strand, Vik house
+Truth: random
+
+[GOSSIP: Ingrid on the quay]
+About: Ingrid Haugen
+Says: Ingrid walks the quay at night when she can't sleep - she was out there again that night, after eleven.
+Heard from: Lars Brekke, Per Moen, The quay
+Truth: random
+
+[GOSSIP: Tor's workshop light]
+About: Tor Solberg
+Says: Tor's workshop light was on half the night; he never sleeps when there's an engine to fix.
+Heard from: Jonas Berg, Kvitvik school
+Truth: random
+
+[GOSSIP: Late light at the hall]
+About: The market hall
+Says: The market hall light was still on near midnight, and the back door was opened and locked again with a key; nobody broke in.
+Heard from: Ruth Eide, Sjøbua
+Can point to: has a key to the market hall
+
+[GOSSIP: Light steps on the square]
+About: The market hall
+Says: After the snow stopped somebody crossed the square in a hurry, light quick steps, small boots by the sound of them.
+Heard from: Ruth Eide, Kvitvik school
+Can point to: small feet
+
+[GOSSIP: The church door in the night]
+About: Kvitvik church
+Says: The church side door was banging in the wind after midnight, as if someone had unlocked it and not shut it properly.
+Heard from: Agnes Lindgren, Kvitvik church
+Can point to: has a church key

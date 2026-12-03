@@ -1,0 +1,40 @@
+{
+  "id": "dice",
+  "builtin": "dice",
+  "name": "Dice Roller",
+  "description": "Roll dice when an outcome should be left to chance.",
+  "enabled": false,
+  "tool": {
+    "name": "roll_dice",
+    "description": "Roll dice. Call this whenever the outcome of a chance event (an attack, a gamble, a leap, whether someone notices) should be left to chance instead of decided by you. Using it keeps the story fair and unpredictable. Say what the roll decides, and give a difficulty when there is a pass or fail: the result says which.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "reason": {
+          "type": "string",
+          "description": "What the roll decides, in a few words (\"leap over the gap\")"
+        },
+        "count": {
+          "type": "number",
+          "description": "How many dice to roll (default 1, max 20)"
+        },
+        "sides": {
+          "type": "number",
+          "description": "Sides per die (default 6, max 1000)"
+        },
+        "modifier": {
+          "type": "number",
+          "description": "Flat bonus or penalty added to the total (default 0)"
+        },
+        "dc": {
+          "type": "number",
+          "description": "Difficulty: the total needed to succeed. Leave it out when there is no pass or fail."
+        }
+      },
+      "required": [
+        "reason"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

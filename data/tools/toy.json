@@ -1,0 +1,37 @@
+{
+  "id": "toy",
+  "builtin": "toy",
+  "name": "Lovense",
+  "description": "Control a Lovense toy through its app's local server.",
+  "enabled": false,
+  "config": {
+    "host": "127.0.0.1",
+    "port": 20010
+  },
+  "tool": {
+    "name": "lovense",
+    "description": "Control the user's Lovense toy through their Lovense app (Game Mode or Connect must be running with local control enabled). The user feels everything immediately — weave it into the scene where it fits. Set mode (vibrate, rotate, pump, thrusting, fingering, suction, depth, stop) with intensity 0-20 (pump/depth max 3) and duration in seconds, or use a named preset pattern. Intensity 0 or mode stop halts everything.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "description": "vibrate (default), rotate, pump, thrusting, fingering, suction, depth, or stop"
+        },
+        "intensity": {
+          "type": "number",
+          "description": "Strength: 0-20 (pump and depth top out at 3). 0 stops the toy."
+        },
+        "duration": {
+          "type": "number",
+          "description": "Seconds to run (default 10, max 600)"
+        },
+        "preset": {
+          "type": "string",
+          "description": "Named pattern instead of a steady level: pulse, wave, fireworks, or earthquake"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
