@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "kind": "app",
   "description": "Murder mysteries for Molfar Vertep: you are the investigator, a detective card guides you, and the Cases engine builds a new, fair, locked case from a hand-written case file every game: the killer, the weapon, the real clues and the false leads change each time. Case board with suspects, clues, gossip, timeline and accusations; clue pictures in the chat. Two cases included. Optional add-on: Casebook. A fork of Vertep; AGPL-3.0.",
-  "author": "Based on Vertep by Project Chrysalis and Molfar Vertep",
+  "author": "coffeebeans",
   "engine": "^1.0.0",
   "settingsView": "settings",
   "reads": [
