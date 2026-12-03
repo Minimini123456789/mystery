@@ -2,7 +2,6 @@
   "name": "Studio Import",
   "version": "1.14.0",
   "description": "Clean-room import: character cards (PNG v2/v3 + JSON + chub/CharacterHub URL), world info, presets, regex, personas, themes, chats; full backup zips (text entries plugin-side, PNG cards via the browser path); chub, RisuRealm, CharaVault, Wyvern, Pygmalion, JannyAI and Botbooru search; card downloads from RisuRealm, CharaVault, Wyvern, Pygmalion, Botbooru and direct links (GitHub raw, Hugging Face, Catbox, Discord). Zero external code — public data formats only.",
-  "origin": "imported",
   "permissions": [
     "routes",
     "fs",
@@ -32,9 +31,5 @@
     "search.jannyai.com",
     "image.jannyai.com",
     "botbooru.com"
-  ],
-  "source": {
-    "git": "https://github.com/MolfarWav/Molfar.Vertep-Roleplay",
-    "head": "448018ba55e7d57076cd10ca80ab1693129c336c"
-  }
+  ]
 }

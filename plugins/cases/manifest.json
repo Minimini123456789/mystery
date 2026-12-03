@@ -2,7 +2,6 @@
   "name": "Cases",
   "version": "0.1.0",
   "description": "Murder mysteries on top of World: a case file adds the mystery layer (marks, weak points, tells, hiding spots, clues, gossip, rules) to a saved world's records. Starting a case in a chat builds a hidden, locked solution in code (fair-play checked) with one case-writer call for the prose; each reply gets only the slice of it the scene needs. No dice: searching, pressing with evidence and reading people decide. State lives in data/cases/state/<chatId>.json.",
-  "origin": "local",
   "permissions": [
     "routes",
     "llm",

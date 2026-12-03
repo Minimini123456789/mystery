@@ -2,7 +2,6 @@
   "name": "Litopys",
   "version": "2.1.0",
   "description": "The story record of each chat, shown in the Library. A worker cuts the story into scenes and, for each closed scene, writes one chapter (what changed, not a retelling) and the durable facts that came with it into data/litopys/chats/<chat>.json; older chapters can merge into arcs. Before each reply it adds one block of chapters and facts within a token budget, and the messages it holds leave the prompt. Old Memory and Litopys 1.x data are carried over once. Formerly Archivarius.",
-  "origin": "imported",
   "permissions": [
     "routes",
     "llm",
@@ -19,9 +18,5 @@
   ],
   "limits": {
     "executionMs": 30000
-  },
-  "source": {
-    "git": "https://github.com/MolfarWav/Molfar.Vertep-Roleplay",
-    "head": "448018ba55e7d57076cd10ca80ab1693129c336c"
   }
 }
