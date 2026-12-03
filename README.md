@@ -1,6 +1,6 @@
 # Mystery & Casebook
 
-A roleplay murder mystery where **you** are the investigator. It's made as two apps for Molfar: **Mystery** and **Casebook**. Every game hides a different killer in the same case file, which you, a friend or an LLM writes.
+A roleplay murder mystery where **you** are the investigator. It's made as two apps for Molfar: **Mystery** and **Casebook**. *Casebook** is shipped as an  extra addon. Every game hides a different killer in the same case file, which you, a friend or an LLM writes.
 
 - **Mystery** is where you play: the chat with your detective, plus the case board, where you search places, question and press suspects, collect clues and gossip, build your timeline and accuse.
 - **Casebook** is your case file in a tab of its own: a corkboard with red wool, people files, everyone's whereabouts through the night, gossip, and the clue pictures. Open it side by side with Mystery.
